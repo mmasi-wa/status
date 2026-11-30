@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:45:26.423Z",
+ "updated": "2026-11-30T19:51:39.109Z",
  "sources": {
   "sentinelone": {
    "name": "SentinelOne",
@@ -284,7 +284,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-11-30T18:45:26.423Z"
+   "checked": "2026-11-30T19:51:39.109Z"
   },
   "zoom": {
    "name": "Zoom Phone & Meetings (NA)",
@@ -537,7 +537,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-11-30T18:45:26.423Z"
+   "checked": "2026-11-30T19:51:39.109Z"
   },
   "cox": {
    "name": "Dealertrack & Xtime",
@@ -607,7 +607,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-11-30T18:45:26.423Z"
+   "checked": "2026-11-30T19:51:39.109Z"
   },
   "cdk": {
    "name": "CDK Unify",
@@ -621,7 +621,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-11-30T18:45:26.423Z"
+   "checked": "2026-11-30T19:51:39.109Z"
   },
   "meraki": {
    "name": "Meraki (NA)",
@@ -630,12 +630,12 @@
    "detail": "Can't read this page: No components matched the include/exclude filter",
    "incidents": [],
    "components": [],
-   "fails": 146,
+   "fails": 147,
    "error": "No components matched the include/exclude filter",
-   "badStreak": 146,
+   "badStreak": 147,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-11-30T18:45:26.423Z"
+   "checked": "2026-11-30T19:51:39.109Z"
   },
   "google": {
    "name": "Google Workspace",
@@ -649,7 +649,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-11-30T18:45:26.423Z"
+   "checked": "2026-11-30T19:51:39.109Z"
   },
   "kaseya": {
    "name": "Kaseya VSA X & BMS (NA)",
@@ -692,21 +692,14 @@
      "status": "operational"
     }
    ],
-   "incidents": [
-    {
-     "title": "VSA10 - Scheduled Maintenance - v10.30 Release - APAC",
-     "update": "Maintenance in progress",
-     "url": "https://stspg.io/864xw2wzc0xx",
-     "at": "2026-11-30T12:00:09.463-05:00"
-    }
-   ],
+   "incidents": [],
    "detail": "All monitored components operational",
    "fails": 0,
    "error": null,
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-11-30T18:45:26.423Z"
+   "checked": "2026-11-30T19:51:39.109Z"
   },
   "origence": {
    "name": "Origence (NA)",
@@ -715,12 +708,12 @@
    "detail": "Can't read this page: HTTP 404",
    "incidents": [],
    "components": [],
-   "fails": 146,
+   "fails": 147,
    "error": "HTTP 404",
-   "badStreak": 146,
+   "badStreak": 147,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-11-30T18:45:26.423Z"
+   "checked": "2026-11-30T19:51:39.109Z"
   }
  }
 }
