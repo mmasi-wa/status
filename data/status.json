@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:52:34.482Z",
+ "updated": "2026-12-02T22:35:22.208Z",
  "sources": {
   "sentinelone": {
    "name": "SentinelOne",
@@ -284,7 +284,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-02T20:52:34.482Z"
+   "checked": "2026-12-02T22:35:22.208Z"
   },
   "zoom": {
    "name": "Zoom Phone & Meetings (NA)",
@@ -537,7 +537,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-02T20:52:34.482Z"
+   "checked": "2026-12-02T22:35:22.208Z"
   },
   "cox": {
    "name": "Dealertrack & Xtime",
@@ -607,7 +607,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-02T20:52:34.482Z"
+   "checked": "2026-12-02T22:35:22.208Z"
   },
   "cdk": {
    "name": "CDK Unify",
@@ -621,7 +621,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-02T20:52:34.482Z"
+   "checked": "2026-12-02T22:35:22.208Z"
   },
   "meraki": {
    "name": "Meraki (NA)",
@@ -630,12 +630,12 @@
    "detail": "Can't read this page: No components matched the include/exclude filter",
    "incidents": [],
    "components": [],
-   "fails": 173,
+   "fails": 174,
    "error": "No components matched the include/exclude filter",
-   "badStreak": 173,
+   "badStreak": 174,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-02T20:52:34.482Z"
+   "checked": "2026-12-02T22:35:22.208Z"
   },
   "google": {
    "name": "Google Workspace",
@@ -649,7 +649,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-02T20:52:34.482Z"
+   "checked": "2026-12-02T22:35:22.208Z"
   },
   "kaseya": {
    "name": "Kaseya VSA X & BMS (NA)",
@@ -694,12 +694,6 @@
    ],
    "incidents": [
     {
-     "title": "RMM - Pinotage (EU1) - Platform Maintenance",
-     "update": "Maintenance in progress",
-     "url": "https://stspg.io/w0tt1btjg74k",
-     "at": "2026-12-02T14:30:07.313-05:00"
-    },
-    {
      "title": "Scheduled Maintenance – Cloud Target Appliance Upgrades",
      "update": "Maintenance in progress",
      "url": "https://stspg.io/y4z2sqlsrz5s",
@@ -712,7 +706,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-02T20:52:34.482Z"
+   "checked": "2026-12-02T22:35:22.208Z"
   },
   "origence": {
    "name": "Origence (NA)",
@@ -721,12 +715,12 @@
    "detail": "Can't read this page: HTTP 404",
    "incidents": [],
    "components": [],
-   "fails": 173,
+   "fails": 174,
    "error": "HTTP 404",
-   "badStreak": 173,
+   "badStreak": 174,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-02T20:52:34.482Z"
+   "checked": "2026-12-02T22:35:22.208Z"
   }
  }
 }
