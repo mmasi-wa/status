@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T10:17:18.560Z",
+ "updated": "2026-12-02T12:33:21.981Z",
  "sources": {
   "sentinelone": {
    "name": "SentinelOne",
@@ -284,7 +284,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-02T10:17:18.560Z"
+   "checked": "2026-12-02T12:33:21.981Z"
   },
   "zoom": {
    "name": "Zoom Phone & Meetings (NA)",
@@ -537,7 +537,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-02T10:17:18.560Z"
+   "checked": "2026-12-02T12:33:21.981Z"
   },
   "cox": {
    "name": "Dealertrack & Xtime",
@@ -607,7 +607,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-02T10:17:18.560Z"
+   "checked": "2026-12-02T12:33:21.981Z"
   },
   "cdk": {
    "name": "CDK Unify",
@@ -621,7 +621,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-02T10:17:18.560Z"
+   "checked": "2026-12-02T12:33:21.981Z"
   },
   "meraki": {
    "name": "Meraki (NA)",
@@ -630,12 +630,12 @@
    "detail": "Can't read this page: No components matched the include/exclude filter",
    "incidents": [],
    "components": [],
-   "fails": 168,
+   "fails": 169,
    "error": "No components matched the include/exclude filter",
-   "badStreak": 168,
+   "badStreak": 169,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-02T10:17:18.560Z"
+   "checked": "2026-12-02T12:33:21.981Z"
   },
   "google": {
    "name": "Google Workspace",
@@ -649,7 +649,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-02T10:17:18.560Z"
+   "checked": "2026-12-02T12:33:21.981Z"
   },
   "kaseya": {
    "name": "Kaseya VSA X & BMS (NA)",
@@ -699,7 +699,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-02T10:17:18.560Z"
+   "checked": "2026-12-02T12:33:21.981Z"
   },
   "origence": {
    "name": "Origence (NA)",
@@ -708,12 +708,12 @@
    "detail": "Can't read this page: HTTP 404",
    "incidents": [],
    "components": [],
-   "fails": 168,
+   "fails": 169,
    "error": "HTTP 404",
-   "badStreak": 168,
+   "badStreak": 169,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-02T10:17:18.560Z"
+   "checked": "2026-12-02T12:33:21.981Z"
   }
  }
 }
