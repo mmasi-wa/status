@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:48:46.389Z",
+ "updated": "2026-12-03T10:27:35.107Z",
  "sources": {
   "sentinelone": {
    "name": "SentinelOne",
@@ -284,7 +284,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-03T07:48:46.389Z"
+   "checked": "2026-12-03T10:27:35.107Z"
   },
   "zoom": {
    "name": "Zoom Phone & Meetings (NA)",
@@ -531,7 +531,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-03T07:48:46.389Z"
+   "checked": "2026-12-03T10:27:35.107Z"
   },
   "cox": {
    "name": "Dealertrack & Xtime",
@@ -601,7 +601,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-03T07:48:46.389Z"
+   "checked": "2026-12-03T10:27:35.107Z"
   },
   "cdk": {
    "name": "CDK Unify",
@@ -615,7 +615,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-03T07:48:46.389Z"
+   "checked": "2026-12-03T10:27:35.107Z"
   },
   "meraki": {
    "name": "Meraki (NA)",
@@ -624,12 +624,12 @@
    "detail": "Can't read this page: No components matched the include/exclude filter",
    "incidents": [],
    "components": [],
-   "fails": 178,
+   "fails": 179,
    "error": "No components matched the include/exclude filter",
-   "badStreak": 178,
+   "badStreak": 179,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-03T07:48:46.389Z"
+   "checked": "2026-12-03T10:27:35.107Z"
   },
   "google": {
    "name": "Google Workspace",
@@ -643,7 +643,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-03T07:48:46.389Z"
+   "checked": "2026-12-03T10:27:35.107Z"
   },
   "kaseya": {
    "name": "Kaseya VSA X & BMS (NA)",
@@ -686,14 +686,33 @@
      "status": "operational"
     }
    ],
-   "incidents": [],
+   "incidents": [
+    {
+     "title": "Scheduled Maintenance - UTMSP/ UniView",
+     "update": "Maintenance in progress",
+     "url": "https://stspg.io/0chdpklb6vf6",
+     "at": "2026-12-03T05:01:07.934-05:00"
+    },
+    {
+     "title": "Kaseya Store - Scheduled Maintenance - Release",
+     "update": "Maintenance in progress",
+     "url": "https://stspg.io/jhw64w67chhz",
+     "at": "2026-12-03T05:00:08.658-05:00"
+    },
+    {
+     "title": "RMM - Vidal (US East) - Platform Maintenance",
+     "update": "Maintenance in progress",
+     "url": "https://stspg.io/1bzhmy3kgx7t",
+     "at": "2026-12-03T04:00:08.809-05:00"
+    }
+   ],
    "detail": "All monitored components operational",
    "fails": 0,
    "error": null,
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-03T07:48:46.389Z"
+   "checked": "2026-12-03T10:27:35.107Z"
   },
   "origence": {
    "name": "Origence (NA)",
@@ -702,12 +721,12 @@
    "detail": "Can't read this page: HTTP 404",
    "incidents": [],
    "components": [],
-   "fails": 178,
+   "fails": 179,
    "error": "HTTP 404",
-   "badStreak": 178,
+   "badStreak": 179,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-03T07:48:46.389Z"
+   "checked": "2026-12-03T10:27:35.107Z"
   }
  }
 }
