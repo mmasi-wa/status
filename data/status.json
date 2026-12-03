@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:11:59.681Z",
+ "updated": "2026-12-03T05:27:56.874Z",
  "sources": {
   "sentinelone": {
    "name": "SentinelOne",
@@ -284,7 +284,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-03T03:11:59.681Z"
+   "checked": "2026-12-03T05:27:56.874Z"
   },
   "zoom": {
    "name": "Zoom Phone & Meetings (NA)",
@@ -537,7 +537,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-03T03:11:59.681Z"
+   "checked": "2026-12-03T05:27:56.874Z"
   },
   "cox": {
    "name": "Dealertrack & Xtime",
@@ -607,7 +607,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-03T03:11:59.681Z"
+   "checked": "2026-12-03T05:27:56.874Z"
   },
   "cdk": {
    "name": "CDK Unify",
@@ -621,7 +621,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-03T03:11:59.681Z"
+   "checked": "2026-12-03T05:27:56.874Z"
   },
   "meraki": {
    "name": "Meraki (NA)",
@@ -630,12 +630,12 @@
    "detail": "Can't read this page: No components matched the include/exclude filter",
    "incidents": [],
    "components": [],
-   "fails": 176,
+   "fails": 177,
    "error": "No components matched the include/exclude filter",
-   "badStreak": 176,
+   "badStreak": 177,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-03T03:11:59.681Z"
+   "checked": "2026-12-03T05:27:56.874Z"
   },
   "google": {
    "name": "Google Workspace",
@@ -649,7 +649,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-03T03:11:59.681Z"
+   "checked": "2026-12-03T05:27:56.874Z"
   },
   "kaseya": {
    "name": "Kaseya VSA X & BMS (NA)",
@@ -692,21 +692,14 @@
      "status": "operational"
     }
    ],
-   "incidents": [
-    {
-     "title": "Scheduled Maintenance – Cloud Target Appliance Upgrades",
-     "update": "Maintenance in progress",
-     "url": "https://stspg.io/y4z2sqlsrz5s",
-     "at": "2026-12-02T09:57:07.666-05:00"
-    }
-   ],
+   "incidents": [],
    "detail": "All monitored components operational",
    "fails": 0,
    "error": null,
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-03T03:11:59.681Z"
+   "checked": "2026-12-03T05:27:56.874Z"
   },
   "origence": {
    "name": "Origence (NA)",
@@ -715,12 +708,12 @@
    "detail": "Can't read this page: HTTP 404",
    "incidents": [],
    "components": [],
-   "fails": 176,
+   "fails": 177,
    "error": "HTTP 404",
-   "badStreak": 176,
+   "badStreak": 177,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-03T03:11:59.681Z"
+   "checked": "2026-12-03T05:27:56.874Z"
   }
  }
 }
