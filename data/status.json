@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:56:36.941Z",
+ "updated": "2026-12-04T15:57:14.496Z",
  "sources": {
   "sentinelone": {
    "name": "SentinelOne",
@@ -284,7 +284,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-04T14:56:36.941Z"
+   "checked": "2026-12-04T15:57:14.496Z"
   },
   "zoom": {
    "name": "Zoom Phone & Meetings (NA)",
@@ -537,77 +537,21 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-04T14:56:36.941Z"
+   "checked": "2026-12-04T15:57:14.496Z"
   },
   "cox": {
    "name": "Dealertrack & Xtime",
    "link": "https://coxautoapi.statuspage.io",
-   "status": "operational",
-   "components": [
-    {
-     "id": "1y4r7nzwkssp",
-     "name": "Xtime / Service Marketing",
-     "status": "operational"
-    },
-    {
-     "id": "dhdx586j55nv",
-     "name": "Digital Retailing / Dealertrack Credit Application",
-     "status": "operational"
-    },
-    {
-     "id": "g2pd592mz0m9",
-     "name": "Xtime / Service Scheduling",
-     "status": "operational"
-    },
-    {
-     "id": "md5nw97cl0rf",
-     "name": "Digital Retailing / Dealertrack Leads",
-     "status": "operational"
-    },
-    {
-     "id": "9qbgzksgz5tl",
-     "name": "Xtime / Service Catalog",
-     "status": "operational"
-    },
-    {
-     "id": "j7ksb55h3gzt",
-     "name": "Xtime / Consumer Media Events - oAuthPurposeOnly - 1.x",
-     "status": "operational"
-    },
-    {
-     "id": "kxm8glmqqgqh",
-     "name": "Digital Retailing / Dealertrack Dealer Lender Information",
-     "status": "operational"
-    },
-    {
-     "id": "jsqxqrhtvrld",
-     "name": "Xtime / Xtime Logi Retail Reporting Federated Authorization - 1.x",
-     "status": "operational"
-    },
-    {
-     "id": "pmmjbmnwmcq5",
-     "name": "Digital Retailing / Dealertrack Leads V2 - 1.x",
-     "status": "operational"
-    },
-    {
-     "id": "ldrp2dx31zkq",
-     "name": "Digital Retailing / Dealertrack Credit Application V2 - 1.x",
-     "status": "operational"
-    },
-    {
-     "id": "hjdwqdjbv6rc",
-     "name": "Digital Retailing / Dealertrack Dealer Lender Information V2 - 1.x",
-     "status": "operational"
-    }
-   ],
+   "status": "unknown",
+   "detail": "Can't read this page: The operation was aborted due to timeout",
    "incidents": [],
-   "detail": "All monitored components operational",
-   "fails": 0,
-   "error": null,
-   "badStreak": 0,
+   "components": [],
+   "fails": 1,
+   "error": "The operation was aborted due to timeout",
+   "badStreak": 1,
    "alerting": false,
-   "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-04T14:56:36.941Z"
+   "lastChange": "2026-12-04T15:57:14.496Z",
+   "checked": "2026-12-04T15:57:14.496Z"
   },
   "cdk": {
    "name": "CDK Unify",
@@ -621,7 +565,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-04T14:56:36.941Z"
+   "checked": "2026-12-04T15:57:14.496Z"
   },
   "meraki": {
    "name": "Meraki (NA)",
@@ -630,12 +574,12 @@
    "detail": "Can't read this page: No components matched the include/exclude filter",
    "incidents": [],
    "components": [],
-   "fails": 197,
+   "fails": 198,
    "error": "No components matched the include/exclude filter",
-   "badStreak": 197,
+   "badStreak": 198,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-04T14:56:36.941Z"
+   "checked": "2026-12-04T15:57:14.496Z"
   },
   "google": {
    "name": "Google Workspace",
@@ -649,7 +593,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-04T14:56:36.941Z"
+   "checked": "2026-12-04T15:57:14.496Z"
   },
   "kaseya": {
    "name": "Kaseya VSA X & BMS (NA)",
@@ -699,7 +643,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-04T14:56:36.941Z"
+   "checked": "2026-12-04T15:57:14.496Z"
   },
   "origence": {
    "name": "Origence (NA)",
@@ -708,12 +652,12 @@
    "detail": "Can't read this page: HTTP 404",
    "incidents": [],
    "components": [],
-   "fails": 197,
+   "fails": 198,
    "error": "HTTP 404",
-   "badStreak": 197,
+   "badStreak": 198,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-04T14:56:36.941Z"
+   "checked": "2026-12-04T15:57:14.496Z"
   }
  }
 }
