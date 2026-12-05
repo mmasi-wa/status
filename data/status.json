@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T05:27:23.363Z",
+ "updated": "2026-12-05T06:23:22.373Z",
  "sources": {
   "sentinelone": {
    "name": "SentinelOne",
@@ -284,7 +284,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-05T05:27:23.363Z"
+   "checked": "2026-12-05T06:23:22.373Z"
   },
   "zoom": {
    "name": "Zoom Phone & Meetings (NA)",
@@ -294,12 +294,12 @@
     {
      "id": "3z7b6jks10hm",
      "name": "Zoom Meetings / Zoom Meetings",
-     "status": "operational"
+     "status": "maintenance"
     },
     {
      "id": "jh6w5p8b9yv9",
      "name": "Zoom Phone - NORTH AMERICA / Zoom Phone",
-     "status": "operational"
+     "status": "maintenance"
     },
     {
      "id": "c0vx53f3d6v5",
@@ -454,7 +454,7 @@
     {
      "id": "gkx8x46kw77h",
      "name": "Zoom Meetings / Recording",
-     "status": "operational"
+     "status": "maintenance"
     },
     {
      "id": "97j86xk8dflw",
@@ -519,6 +519,12 @@
    ],
    "incidents": [
     {
+     "title": "Network Maintenance in SJC Data Center: December 04, 2026",
+     "update": "Maintenance in progress",
+     "url": "https://stspg.io/ff87cfjyzct4",
+     "at": "2026-12-04T22:00:12.677-08:00"
+    },
+    {
      "title": "Zoom Phone India Maintenance (Mumbai) : December 04, 2026",
      "update": "Maintenance in progress",
      "url": "https://stspg.io/0cq7md62t6nh",
@@ -537,7 +543,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-05T05:27:23.363Z"
+   "checked": "2026-12-05T06:23:22.373Z"
   },
   "cox": {
    "name": "Dealertrack & Xtime",
@@ -607,7 +613,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-04T16:56:15.811Z",
-   "checked": "2026-12-05T05:27:23.363Z"
+   "checked": "2026-12-05T06:23:22.373Z"
   },
   "cdk": {
    "name": "CDK Unify",
@@ -621,7 +627,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-05T05:27:23.363Z"
+   "checked": "2026-12-05T06:23:22.373Z"
   },
   "meraki": {
    "name": "Meraki (NA)",
@@ -671,7 +677,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-04T22:39:31.552Z",
-   "checked": "2026-12-05T05:27:23.363Z"
+   "checked": "2026-12-05T06:23:22.373Z"
   },
   "google": {
    "name": "Google Workspace",
@@ -685,7 +691,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-05T05:27:23.363Z"
+   "checked": "2026-12-05T06:23:22.373Z"
   },
   "kaseya": {
    "name": "Kaseya VSA X & BMS (NA)",
@@ -742,7 +748,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-05T05:27:23.363Z"
+   "checked": "2026-12-05T06:23:22.373Z"
   },
   "origence": {
    "name": "Origence (NA)",
@@ -751,12 +757,12 @@
    "detail": "Can't read this page: HTTP 404",
    "incidents": [],
    "components": [],
-   "fails": 211,
+   "fails": 212,
    "error": "HTTP 404",
-   "badStreak": 211,
+   "badStreak": 212,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-05T05:27:23.363Z"
+   "checked": "2026-12-05T06:23:22.373Z"
   }
  }
 }
