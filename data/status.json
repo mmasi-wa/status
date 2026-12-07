@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:25:58.955Z",
+ "updated": "2026-12-07T18:22:56.569Z",
  "sources": {
   "sentinelone": {
    "name": "SentinelOne",
@@ -284,7 +284,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-07T17:25:58.955Z"
+   "checked": "2026-12-07T18:22:56.569Z"
   },
   "zoom": {
    "name": "Zoom Phone & Meetings (NA)",
@@ -519,12 +519,6 @@
    ],
    "incidents": [
     {
-     "title": "Zoom Phone India Maintenance (Mumbai) : December 04, 2026",
-     "update": "Maintenance in progress",
-     "url": "https://stspg.io/0cq7md62t6nh",
-     "at": "2026-12-06T07:52:43.244-08:00"
-    },
-    {
      "title": "Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)",
      "update": "Maintenance in progress",
      "url": "https://stspg.io/5h9vjfq5clpj",
@@ -537,7 +531,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-07T17:25:58.955Z"
+   "checked": "2026-12-07T18:22:56.569Z"
   },
   "cox": {
    "name": "Dealertrack & Xtime",
@@ -607,7 +601,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-04T16:56:15.811Z",
-   "checked": "2026-12-07T17:25:58.955Z"
+   "checked": "2026-12-07T18:22:56.569Z"
   },
   "cdk": {
    "name": "CDK Unify",
@@ -621,7 +615,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-07T17:25:58.955Z"
+   "checked": "2026-12-07T18:22:56.569Z"
   },
   "meraki": {
    "name": "Meraki (NA)",
@@ -671,7 +665,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-04T22:39:31.552Z",
-   "checked": "2026-12-07T17:25:58.955Z"
+   "checked": "2026-12-07T18:22:56.569Z"
   },
   "google": {
    "name": "Google Workspace",
@@ -685,7 +679,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-07T17:25:58.955Z"
+   "checked": "2026-12-07T18:22:56.569Z"
   },
   "kaseya": {
    "name": "Kaseya VSA X & BMS (NA)",
@@ -735,7 +729,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-07T17:25:58.955Z"
+   "checked": "2026-12-07T18:22:56.569Z"
   },
   "origence": {
    "name": "Origence (NA)",
@@ -744,12 +738,12 @@
    "detail": "Can't read this page: HTTP 404",
    "incidents": [],
    "components": [],
-   "fails": 272,
+   "fails": 273,
    "error": "HTTP 404",
-   "badStreak": 272,
+   "badStreak": 273,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-07T17:25:58.955Z"
+   "checked": "2026-12-07T18:22:56.569Z"
   }
  }
 }
