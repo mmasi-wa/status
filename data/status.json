@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:47:08.703Z",
+ "updated": "2026-12-07T23:42:28.415Z",
  "sources": {
   "sentinelone": {
    "name": "SentinelOne",
@@ -284,7 +284,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-07T22:47:08.703Z"
+   "checked": "2026-12-07T23:42:28.415Z"
   },
   "zoom": {
    "name": "Zoom Phone & Meetings (NA)",
@@ -531,7 +531,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-07T22:47:08.703Z"
+   "checked": "2026-12-07T23:42:28.415Z"
   },
   "cox": {
    "name": "Dealertrack & Xtime",
@@ -601,7 +601,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-04T16:56:15.811Z",
-   "checked": "2026-12-07T22:47:08.703Z"
+   "checked": "2026-12-07T23:42:28.415Z"
   },
   "cdk": {
    "name": "CDK Unify",
@@ -615,7 +615,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-07T22:47:08.703Z"
+   "checked": "2026-12-07T23:42:28.415Z"
   },
   "meraki": {
    "name": "Meraki (NA)",
@@ -665,21 +665,28 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-04T22:39:31.552Z",
-   "checked": "2026-12-07T22:47:08.703Z"
+   "checked": "2026-12-07T23:42:28.415Z"
   },
   "google": {
    "name": "Google Workspace",
    "link": "https://www.google.com/appsstatus/dashboard/",
-   "status": "operational",
+   "status": "degraded",
    "components": [],
-   "incidents": [],
-   "detail": "No open incidents",
+   "incidents": [
+    {
+     "title": "ChromeOS",
+     "update": "**Title**\nChromeOS customers are experiencing issues installing version-pinned apps and extensions.\n**Description**\nWe are experiencing an issue with ChromeOS beginning Friday, 2026-12-04 11:16 PST.\nOur engineering team has identified the cause of this issue and has started a mitigation.\nWe will provide an update by Monday, 2026-12-07 20:00 PST with current details.\nWe apologize to all who are affected by the disruption.\n**Symptoms**\nAdministrators may observe that version-pinned, force-installed Chrome apps or extensions fail to install on newly enrolled ChromeOS devices, powerwashed devices, or for new user sign-ins (and do not appear pinned to the shelf/taskbar). In the Google Admin console, affected apps may display the error: \"Version pinned failed for this app. Please try again later.\"\nDevices and user profiles that already have the pinned app or extension installed continue to function normally. Force-installing or pinning the latest version from the Chrome Web Store is not affected.\n**Workaround**\nNone at this time.",
+     "url": "https://www.google.com/appsstatus/dashboard/",
+     "at": "2026-12-07T23:38:16+00:00"
+    }
+   ],
+   "detail": "1 open incident(s)",
    "fails": 0,
    "error": null,
-   "badStreak": 0,
+   "badStreak": 1,
    "alerting": false,
-   "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-07T22:47:08.703Z"
+   "lastChange": "2026-12-07T23:42:28.415Z",
+   "checked": "2026-12-07T23:42:28.415Z"
   },
   "kaseya": {
    "name": "Kaseya VSA X & BMS (NA)",
@@ -722,21 +729,14 @@
      "status": "operational"
     }
    ],
-   "incidents": [
-    {
-     "title": "RMM - Merlot (EU2) - Platform Maintenance",
-     "update": "Maintenance in progress",
-     "url": "https://stspg.io/53pvmwb2ztv3",
-     "at": "2026-12-07T15:00:08.837-05:00"
-    }
-   ],
+   "incidents": [],
    "detail": "All monitored components operational",
    "fails": 0,
    "error": null,
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-07T22:47:08.703Z"
+   "checked": "2026-12-07T23:42:28.415Z"
   },
   "origence": {
    "name": "Origence (NA)",
@@ -745,12 +745,12 @@
    "detail": "Can't read this page: HTTP 404",
    "incidents": [],
    "components": [],
-   "fails": 277,
+   "fails": 278,
    "error": "HTTP 404",
-   "badStreak": 277,
+   "badStreak": 278,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-07T22:47:08.703Z"
+   "checked": "2026-12-07T23:42:28.415Z"
   }
  }
 }
