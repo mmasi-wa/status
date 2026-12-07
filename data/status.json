@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:22:56.569Z",
+ "updated": "2026-12-07T19:55:42.303Z",
  "sources": {
   "sentinelone": {
    "name": "SentinelOne",
@@ -284,7 +284,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-07T18:22:56.569Z"
+   "checked": "2026-12-07T19:55:42.303Z"
   },
   "zoom": {
    "name": "Zoom Phone & Meetings (NA)",
@@ -531,7 +531,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-07T18:22:56.569Z"
+   "checked": "2026-12-07T19:55:42.303Z"
   },
   "cox": {
    "name": "Dealertrack & Xtime",
@@ -601,7 +601,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-04T16:56:15.811Z",
-   "checked": "2026-12-07T18:22:56.569Z"
+   "checked": "2026-12-07T19:55:42.303Z"
   },
   "cdk": {
    "name": "CDK Unify",
@@ -615,7 +615,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-07T18:22:56.569Z"
+   "checked": "2026-12-07T19:55:42.303Z"
   },
   "meraki": {
    "name": "Meraki (NA)",
@@ -665,7 +665,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-04T22:39:31.552Z",
-   "checked": "2026-12-07T18:22:56.569Z"
+   "checked": "2026-12-07T19:55:42.303Z"
   },
   "google": {
    "name": "Google Workspace",
@@ -679,7 +679,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-07T18:22:56.569Z"
+   "checked": "2026-12-07T19:55:42.303Z"
   },
   "kaseya": {
    "name": "Kaseya VSA X & BMS (NA)",
@@ -729,7 +729,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-07T18:22:56.569Z"
+   "checked": "2026-12-07T19:55:42.303Z"
   },
   "origence": {
    "name": "Origence (NA)",
@@ -738,12 +738,12 @@
    "detail": "Can't read this page: HTTP 404",
    "incidents": [],
    "components": [],
-   "fails": 273,
+   "fails": 274,
    "error": "HTTP 404",
-   "badStreak": 273,
+   "badStreak": 274,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-07T18:22:56.569Z"
+   "checked": "2026-12-07T19:55:42.303Z"
   }
  }
 }
