@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T10:49:03.996Z",
+ "updated": "2026-12-08T11:47:01.996Z",
  "sources": {
   "sentinelone": {
    "name": "SentinelOne",
@@ -284,7 +284,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-08T10:49:03.996Z"
+   "checked": "2026-12-08T11:47:01.996Z"
   },
   "zoom": {
    "name": "Zoom Phone & Meetings (NA)",
@@ -531,77 +531,21 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-08T10:49:03.996Z"
+   "checked": "2026-12-08T11:47:01.996Z"
   },
   "cox": {
    "name": "Dealertrack & Xtime",
    "link": "https://coxautoapi.statuspage.io",
-   "status": "operational",
-   "components": [
-    {
-     "id": "1y4r7nzwkssp",
-     "name": "Xtime / Service Marketing",
-     "status": "operational"
-    },
-    {
-     "id": "dhdx586j55nv",
-     "name": "Digital Retailing / Dealertrack Credit Application",
-     "status": "operational"
-    },
-    {
-     "id": "g2pd592mz0m9",
-     "name": "Xtime / Service Scheduling",
-     "status": "operational"
-    },
-    {
-     "id": "md5nw97cl0rf",
-     "name": "Digital Retailing / Dealertrack Leads",
-     "status": "operational"
-    },
-    {
-     "id": "9qbgzksgz5tl",
-     "name": "Xtime / Service Catalog",
-     "status": "operational"
-    },
-    {
-     "id": "j7ksb55h3gzt",
-     "name": "Xtime / Consumer Media Events - oAuthPurposeOnly - 1.x",
-     "status": "operational"
-    },
-    {
-     "id": "kxm8glmqqgqh",
-     "name": "Digital Retailing / Dealertrack Dealer Lender Information",
-     "status": "operational"
-    },
-    {
-     "id": "jsqxqrhtvrld",
-     "name": "Xtime / Xtime Logi Retail Reporting Federated Authorization - 1.x",
-     "status": "operational"
-    },
-    {
-     "id": "pmmjbmnwmcq5",
-     "name": "Digital Retailing / Dealertrack Leads V2 - 1.x",
-     "status": "operational"
-    },
-    {
-     "id": "ldrp2dx31zkq",
-     "name": "Digital Retailing / Dealertrack Credit Application V2 - 1.x",
-     "status": "operational"
-    },
-    {
-     "id": "hjdwqdjbv6rc",
-     "name": "Digital Retailing / Dealertrack Dealer Lender Information V2 - 1.x",
-     "status": "operational"
-    }
-   ],
+   "status": "unknown",
+   "detail": "Can't read this page: The operation was aborted due to timeout",
    "incidents": [],
-   "detail": "All monitored components operational",
-   "fails": 0,
-   "error": null,
-   "badStreak": 0,
+   "components": [],
+   "fails": 1,
+   "error": "The operation was aborted due to timeout",
+   "badStreak": 1,
    "alerting": false,
-   "lastChange": "2026-12-04T16:56:15.811Z",
-   "checked": "2026-12-08T10:49:03.996Z"
+   "lastChange": "2026-12-08T11:47:01.996Z",
+   "checked": "2026-12-08T11:47:01.996Z"
   },
   "cdk": {
    "name": "CDK Unify",
@@ -615,7 +559,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-08T10:49:03.996Z"
+   "checked": "2026-12-08T11:47:01.996Z"
   },
   "meraki": {
    "name": "Meraki (NA)",
@@ -665,7 +609,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-04T22:39:31.552Z",
-   "checked": "2026-12-08T10:49:03.996Z"
+   "checked": "2026-12-08T11:47:01.996Z"
   },
   "google": {
    "name": "Google Workspace",
@@ -683,10 +627,10 @@
    "detail": "1 open incident(s)",
    "fails": 0,
    "error": null,
-   "badStreak": 11,
+   "badStreak": 12,
    "alerting": false,
    "lastChange": "2026-12-07T23:42:28.415Z",
-   "checked": "2026-12-08T10:49:03.996Z"
+   "checked": "2026-12-08T11:47:01.996Z"
   },
   "kaseya": {
    "name": "Kaseya VSA X & BMS (NA)",
@@ -736,7 +680,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-08T10:49:03.996Z"
+   "checked": "2026-12-08T11:47:01.996Z"
   },
   "origence": {
    "name": "Origence (NA)",
@@ -745,12 +689,12 @@
    "detail": "Can't read this page: HTTP 404",
    "incidents": [],
    "components": [],
-   "fails": 288,
+   "fails": 289,
    "error": "HTTP 404",
-   "badStreak": 288,
+   "badStreak": 289,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-08T10:49:03.996Z"
+   "checked": "2026-12-08T11:47:01.996Z"
   }
  }
 }
