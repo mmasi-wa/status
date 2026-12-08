@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:47:01.996Z",
+ "updated": "2026-12-08T12:53:09.864Z",
  "sources": {
   "sentinelone": {
    "name": "SentinelOne",
@@ -284,7 +284,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-08T11:47:01.996Z"
+   "checked": "2026-12-08T12:53:09.864Z"
   },
   "zoom": {
    "name": "Zoom Phone & Meetings (NA)",
@@ -531,21 +531,77 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-08T11:47:01.996Z"
+   "checked": "2026-12-08T12:53:09.864Z"
   },
   "cox": {
    "name": "Dealertrack & Xtime",
    "link": "https://coxautoapi.statuspage.io",
-   "status": "unknown",
-   "detail": "Can't read this page: The operation was aborted due to timeout",
+   "status": "operational",
+   "components": [
+    {
+     "id": "1y4r7nzwkssp",
+     "name": "Xtime / Service Marketing",
+     "status": "operational"
+    },
+    {
+     "id": "dhdx586j55nv",
+     "name": "Digital Retailing / Dealertrack Credit Application",
+     "status": "operational"
+    },
+    {
+     "id": "g2pd592mz0m9",
+     "name": "Xtime / Service Scheduling",
+     "status": "operational"
+    },
+    {
+     "id": "md5nw97cl0rf",
+     "name": "Digital Retailing / Dealertrack Leads",
+     "status": "operational"
+    },
+    {
+     "id": "9qbgzksgz5tl",
+     "name": "Xtime / Service Catalog",
+     "status": "operational"
+    },
+    {
+     "id": "j7ksb55h3gzt",
+     "name": "Xtime / Consumer Media Events - oAuthPurposeOnly - 1.x",
+     "status": "operational"
+    },
+    {
+     "id": "kxm8glmqqgqh",
+     "name": "Digital Retailing / Dealertrack Dealer Lender Information",
+     "status": "operational"
+    },
+    {
+     "id": "jsqxqrhtvrld",
+     "name": "Xtime / Xtime Logi Retail Reporting Federated Authorization - 1.x",
+     "status": "operational"
+    },
+    {
+     "id": "pmmjbmnwmcq5",
+     "name": "Digital Retailing / Dealertrack Leads V2 - 1.x",
+     "status": "operational"
+    },
+    {
+     "id": "ldrp2dx31zkq",
+     "name": "Digital Retailing / Dealertrack Credit Application V2 - 1.x",
+     "status": "operational"
+    },
+    {
+     "id": "hjdwqdjbv6rc",
+     "name": "Digital Retailing / Dealertrack Dealer Lender Information V2 - 1.x",
+     "status": "operational"
+    }
+   ],
    "incidents": [],
-   "components": [],
-   "fails": 1,
-   "error": "The operation was aborted due to timeout",
-   "badStreak": 1,
+   "detail": "All monitored components operational",
+   "fails": 0,
+   "error": null,
+   "badStreak": 0,
    "alerting": false,
-   "lastChange": "2026-12-08T11:47:01.996Z",
-   "checked": "2026-12-08T11:47:01.996Z"
+   "lastChange": "2026-12-08T12:53:09.864Z",
+   "checked": "2026-12-08T12:53:09.864Z"
   },
   "cdk": {
    "name": "CDK Unify",
@@ -559,7 +615,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-08T11:47:01.996Z"
+   "checked": "2026-12-08T12:53:09.864Z"
   },
   "meraki": {
    "name": "Meraki (NA)",
@@ -609,7 +665,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-04T22:39:31.552Z",
-   "checked": "2026-12-08T11:47:01.996Z"
+   "checked": "2026-12-08T12:53:09.864Z"
   },
   "google": {
    "name": "Google Workspace",
@@ -619,18 +675,18 @@
    "incidents": [
     {
      "title": "ChromeOS",
-     "update": "**Title**\nChromeOS customers are experiencing issues installing version-pinned apps and extensions.\n**Description**\nWe are experiencing an issue with ChromeOS beginning Friday, 2026-12-04 11:16 PST.\nOur engineering team is actively engaged and continues to work on mitigating this issue.\nWe will provide an update by Tuesday, 2026-12-08 04:00 PST with current details.\nWe apologize to all who are affected by the disruption.\n**Symptoms**\nAdministrators may observe that version-pinned, force-installed Chrome apps or extensions fail to install on newly enrolled ChromeOS devices, powerwashed devices, or for new user sign-ins (and do not appear pinned to the shelf/taskbar). In the Google Admin console, affected apps may display the error: \"Version pinned failed for this app. Please try again later.\"\nDevices and user profiles that already have the pinned app or extension installed continue to function normally. Force-installing or pinning the latest version from the Chrome Web Store is not affected.\n**Workaround**\nNone at this time.",
+     "update": "**Title**\nChromeOS customers are experiencing issues installing version-pinned apps and extensions.\n**Description**\nWe are experiencing an issue with ChromeOS beginning Friday, 2026-12-04 11:16 PST.\nOur engineering team is actively engaged and continues to work on mitigating this issue.\nWe will provide an update by Tuesday, 2026-12-08 11:00 PST with current details.\nWe apologize to all who are affected by the disruption.\n**Symptoms**\nAdministrators may observe that version-pinned, force-installed Chrome apps or extensions fail to install on newly enrolled ChromeOS devices, powerwashed devices, or for new user sign-ins (and do not appear pinned to the shelf/taskbar). In the Google Admin console, affected apps may display the error: \"Version pinned failed for this app. Please try again later.\"\nDevices and user profiles that already have the pinned app or extension installed continue to function normally. Force-installing or pinning the latest version from the Chrome Web Store is not affected.\n**Workaround**\nNone at this time.",
      "url": "https://www.google.com/appsstatus/dashboard/",
-     "at": "2026-12-08T03:21:25+00:00"
+     "at": "2026-12-08T12:11:19+00:00"
     }
    ],
    "detail": "1 open incident(s)",
    "fails": 0,
    "error": null,
-   "badStreak": 12,
+   "badStreak": 13,
    "alerting": false,
    "lastChange": "2026-12-07T23:42:28.415Z",
-   "checked": "2026-12-08T11:47:01.996Z"
+   "checked": "2026-12-08T12:53:09.864Z"
   },
   "kaseya": {
    "name": "Kaseya VSA X & BMS (NA)",
@@ -680,7 +736,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-08T11:47:01.996Z"
+   "checked": "2026-12-08T12:53:09.864Z"
   },
   "origence": {
    "name": "Origence (NA)",
@@ -689,12 +745,12 @@
    "detail": "Can't read this page: HTTP 404",
    "incidents": [],
    "components": [],
-   "fails": 289,
+   "fails": 290,
    "error": "HTTP 404",
-   "badStreak": 289,
+   "badStreak": 290,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-08T11:47:01.996Z"
+   "checked": "2026-12-08T12:53:09.864Z"
   }
  }
 }
