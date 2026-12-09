@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:00:39.809Z",
+ "updated": "2026-12-09T19:00:13.283Z",
  "sources": {
   "sentinelone": {
    "name": "SentinelOne",
@@ -284,7 +284,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-09T18:00:39.809Z"
+   "checked": "2026-12-09T19:00:13.283Z"
   },
   "zoom": {
    "name": "Zoom Phone & Meetings (NA)",
@@ -531,7 +531,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-09T18:00:39.809Z"
+   "checked": "2026-12-09T19:00:13.283Z"
   },
   "cox": {
    "name": "Dealertrack & Xtime",
@@ -601,7 +601,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-08T17:29:00.755Z",
-   "checked": "2026-12-09T18:00:39.809Z"
+   "checked": "2026-12-09T19:00:13.283Z"
   },
   "cdk": {
    "name": "CDK Unify",
@@ -615,7 +615,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-09T18:00:39.809Z"
+   "checked": "2026-12-09T19:00:13.283Z"
   },
   "meraki": {
    "name": "Meraki (NA)",
@@ -665,7 +665,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-04T22:39:31.552Z",
-   "checked": "2026-12-09T18:00:39.809Z"
+   "checked": "2026-12-09T19:00:13.283Z"
   },
   "google": {
    "name": "Google Workspace",
@@ -679,7 +679,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-09T07:49:38.630Z",
-   "checked": "2026-12-09T18:00:39.809Z"
+   "checked": "2026-12-09T19:00:13.283Z"
   },
   "kaseya": {
    "name": "Kaseya VSA X & BMS (NA)",
@@ -724,6 +724,18 @@
    ],
    "incidents": [
     {
+     "title": "VSA9 - Scheduled System Maintenance",
+     "update": "Maintenance in progress",
+     "url": "https://stspg.io/b21bxf9tjg3s",
+     "at": "2026-12-09T13:31:07.588-05:00"
+    },
+    {
+     "title": "VSA10 - Scheduled System Maintenance APAC",
+     "update": "Maintenance in progress",
+     "url": "https://stspg.io/nfw1m4s0b5rp",
+     "at": "2026-12-09T13:30:08.143-05:00"
+    },
+    {
      "title": "Datto RMM - Syrah (APAC) - 15.3.0 Release",
      "update": "Maintenance in progress",
      "url": "https://stspg.io/9gb0dmbk1zrz",
@@ -742,7 +754,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-08T17:29:00.755Z",
-   "checked": "2026-12-09T18:00:39.809Z"
+   "checked": "2026-12-09T19:00:13.283Z"
   },
   "origence": {
    "name": "Origence (NA)",
@@ -751,12 +763,12 @@
    "detail": "Can't read this page: HTTP 404",
    "incidents": [],
    "components": [],
-   "fails": 312,
+   "fails": 313,
    "error": "HTTP 404",
-   "badStreak": 312,
+   "badStreak": 313,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-09T18:00:39.809Z"
+   "checked": "2026-12-09T19:00:13.283Z"
   }
  }
 }
