@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:29:57.635Z",
+ "updated": "2026-12-09T22:41:09.177Z",
  "sources": {
   "sentinelone": {
    "name": "SentinelOne",
@@ -284,12 +284,12 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-09T21:29:57.635Z"
+   "checked": "2026-12-09T22:41:09.177Z"
   },
   "zoom": {
    "name": "Zoom Phone & Meetings (NA)",
    "link": "https://www.zoomstatus.com",
-   "status": "operational",
+   "status": "degraded",
    "components": [
     {
      "id": "3z7b6jks10hm",
@@ -299,7 +299,7 @@
     {
      "id": "jh6w5p8b9yv9",
      "name": "Zoom Phone - NORTH AMERICA / Zoom Phone",
-     "status": "operational"
+     "status": "degraded"
     },
     {
      "id": "c0vx53f3d6v5",
@@ -519,19 +519,25 @@
    ],
    "incidents": [
     {
+     "title": "Service degradation affecting Number Feature changes for a subset of North American telephone numbers",
+     "update": "We have successfully identified the root cause affecting Number feature changes for a subset of telephone numbers due to an underlying carrier issue in North America\n\nOur team is actively working with our underlying carrier on a resolution. We will keep you informed with timely updates as progress is made. \n\nThank you for your patience.",
+     "url": "https://stspg.io/dcdbh3ms7rfc",
+     "at": "2026-12-09T13:43:42.051-08:00"
+    },
+    {
      "title": "Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)",
      "update": "Maintenance in progress",
      "url": "https://stspg.io/5h9vjfq5clpj",
      "at": "2026-11-25T08:00:08.289-08:00"
     }
    ],
-   "detail": "All monitored components operational",
+   "detail": "1 component(s) affected",
    "fails": 0,
    "error": null,
-   "badStreak": 0,
+   "badStreak": 1,
    "alerting": false,
-   "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-09T21:29:57.635Z"
+   "lastChange": "2026-12-09T22:41:09.177Z",
+   "checked": "2026-12-09T22:41:09.177Z"
   },
   "cox": {
    "name": "Dealertrack & Xtime",
@@ -601,7 +607,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-08T17:29:00.755Z",
-   "checked": "2026-12-09T21:29:57.635Z"
+   "checked": "2026-12-09T22:41:09.177Z"
   },
   "cdk": {
    "name": "CDK Unify",
@@ -615,7 +621,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-09T21:29:57.635Z"
+   "checked": "2026-12-09T22:41:09.177Z"
   },
   "meraki": {
    "name": "Meraki (NA)",
@@ -665,7 +671,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-04T22:39:31.552Z",
-   "checked": "2026-12-09T21:29:57.635Z"
+   "checked": "2026-12-09T22:41:09.177Z"
   },
   "google": {
    "name": "Google Workspace",
@@ -679,7 +685,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-09T07:49:38.630Z",
-   "checked": "2026-12-09T21:29:57.635Z"
+   "checked": "2026-12-09T22:41:09.177Z"
   },
   "kaseya": {
    "name": "Kaseya VSA X & BMS (NA)",
@@ -730,12 +736,6 @@
      "at": "2026-12-09T16:01:07.606-05:00"
     },
     {
-     "title": "VSA9 - Scheduled System Maintenance",
-     "update": "Maintenance in progress",
-     "url": "https://stspg.io/wkxzddyfzdpy",
-     "at": "2026-12-09T16:00:35.512-05:00"
-    },
-    {
      "title": "Autotask PSA - EU1, DE1 - Maintenance Notice",
      "update": "Maintenance in progress",
      "url": "https://stspg.io/29pghkgvbw0v",
@@ -746,24 +746,6 @@
      "update": "Maintenance in progress",
      "url": "https://stspg.io/r72rpsthjl4c",
      "at": "2026-12-09T15:01:19.751-05:00"
-    },
-    {
-     "title": "PSA - 2026.6.4 Minor Release - UKLR01, UK01, UK02, UK03, EU1",
-     "update": "Maintenance in progress",
-     "url": "https://stspg.io/dzkjxttrzdnj",
-     "at": "2026-12-09T15:01:07.993-05:00"
-    },
-    {
-     "title": "PSA - 2026.6.4 - PSA Minor Release - German (Deutsch)",
-     "update": "Maintenance in progress",
-     "url": "https://stspg.io/hp32p5zljpq5",
-     "at": "2026-12-09T15:00:08.157-05:00"
-    },
-    {
-     "title": "RMM - Merlot (EU2) - Platform Maintenance",
-     "update": "Maintenance in progress",
-     "url": "https://stspg.io/gzdl02knf9wl",
-     "at": "2026-12-09T14:30:07.307-05:00"
     },
     {
      "title": "Scheduled Maintenance – Cloud Target Appliance Upgrades",
@@ -778,7 +760,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-08T17:29:00.755Z",
-   "checked": "2026-12-09T21:29:57.635Z"
+   "checked": "2026-12-09T22:41:09.177Z"
   },
   "origence": {
    "name": "Origence (NA)",
@@ -787,12 +769,12 @@
    "detail": "Can't read this page: HTTP 404",
    "incidents": [],
    "components": [],
-   "fails": 315,
+   "fails": 316,
    "error": "HTTP 404",
-   "badStreak": 315,
+   "badStreak": 316,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-09T21:29:57.635Z"
+   "checked": "2026-12-09T22:41:09.177Z"
   }
  }
 }
