@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:54:10.534Z",
+ "updated": "2026-12-09T02:57:13.512Z",
  "sources": {
   "sentinelone": {
    "name": "SentinelOne",
@@ -284,7 +284,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-09T01:54:10.534Z"
+   "checked": "2026-12-09T02:57:13.512Z"
   },
   "zoom": {
    "name": "Zoom Phone & Meetings (NA)",
@@ -519,6 +519,12 @@
    ],
    "incidents": [
     {
+     "title": "Scheduled Update to Slow and Prompted versions for Clients: December 08, 2026 (No Operational Impact)",
+     "update": "Maintenance in progress",
+     "url": "https://stspg.io/mfthbb1h3nth",
+     "at": "2026-12-08T18:00:08.660-08:00"
+    },
+    {
      "title": "Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)",
      "update": "Maintenance in progress",
      "url": "https://stspg.io/5h9vjfq5clpj",
@@ -531,7 +537,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-09T01:54:10.534Z"
+   "checked": "2026-12-09T02:57:13.512Z"
   },
   "cox": {
    "name": "Dealertrack & Xtime",
@@ -601,7 +607,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-08T17:29:00.755Z",
-   "checked": "2026-12-09T01:54:10.534Z"
+   "checked": "2026-12-09T02:57:13.512Z"
   },
   "cdk": {
    "name": "CDK Unify",
@@ -615,7 +621,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-09T01:54:10.534Z"
+   "checked": "2026-12-09T02:57:13.512Z"
   },
   "meraki": {
    "name": "Meraki (NA)",
@@ -665,7 +671,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-04T22:39:31.552Z",
-   "checked": "2026-12-09T01:54:10.534Z"
+   "checked": "2026-12-09T02:57:13.512Z"
   },
   "google": {
    "name": "Google Workspace",
@@ -683,10 +689,10 @@
    "detail": "1 open incident(s)",
    "fails": 0,
    "error": null,
-   "badStreak": 25,
+   "badStreak": 26,
    "alerting": false,
    "lastChange": "2026-12-07T23:42:28.415Z",
-   "checked": "2026-12-09T01:54:10.534Z"
+   "checked": "2026-12-09T02:57:13.512Z"
   },
   "kaseya": {
    "name": "Kaseya VSA X & BMS (NA)",
@@ -736,7 +742,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-08T17:29:00.755Z",
-   "checked": "2026-12-09T01:54:10.534Z"
+   "checked": "2026-12-09T02:57:13.512Z"
   },
   "origence": {
    "name": "Origence (NA)",
@@ -745,12 +751,12 @@
    "detail": "Can't read this page: HTTP 404",
    "incidents": [],
    "components": [],
-   "fails": 302,
+   "fails": 303,
    "error": "HTTP 404",
-   "badStreak": 302,
+   "badStreak": 303,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-09T01:54:10.534Z"
+   "checked": "2026-12-09T02:57:13.512Z"
   }
  }
 }
