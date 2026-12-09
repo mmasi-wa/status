@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:41:09.177Z",
+ "updated": "2026-12-09T23:43:19.256Z",
  "sources": {
   "sentinelone": {
    "name": "SentinelOne",
@@ -284,7 +284,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-09T22:41:09.177Z"
+   "checked": "2026-12-09T23:43:19.256Z"
   },
   "zoom": {
    "name": "Zoom Phone & Meetings (NA)",
@@ -534,10 +534,10 @@
    "detail": "1 component(s) affected",
    "fails": 0,
    "error": null,
-   "badStreak": 1,
+   "badStreak": 2,
    "alerting": false,
    "lastChange": "2026-12-09T22:41:09.177Z",
-   "checked": "2026-12-09T22:41:09.177Z"
+   "checked": "2026-12-09T23:43:19.256Z"
   },
   "cox": {
    "name": "Dealertrack & Xtime",
@@ -607,7 +607,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-08T17:29:00.755Z",
-   "checked": "2026-12-09T22:41:09.177Z"
+   "checked": "2026-12-09T23:43:19.256Z"
   },
   "cdk": {
    "name": "CDK Unify",
@@ -621,7 +621,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-09T22:41:09.177Z"
+   "checked": "2026-12-09T23:43:19.256Z"
   },
   "meraki": {
    "name": "Meraki (NA)",
@@ -671,7 +671,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-04T22:39:31.552Z",
-   "checked": "2026-12-09T22:41:09.177Z"
+   "checked": "2026-12-09T23:43:19.256Z"
   },
   "google": {
    "name": "Google Workspace",
@@ -685,7 +685,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-09T07:49:38.630Z",
-   "checked": "2026-12-09T22:41:09.177Z"
+   "checked": "2026-12-09T23:43:19.256Z"
   },
   "kaseya": {
    "name": "Kaseya VSA X & BMS (NA)",
@@ -695,7 +695,7 @@
     {
      "id": "q8ysq84lb3lj",
      "name": "BMS / US",
-     "status": "operational"
+     "status": "maintenance"
     },
     {
      "id": "dz8gyp10v1r8",
@@ -730,22 +730,16 @@
    ],
    "incidents": [
     {
+     "title": "BMS - Scheduled System Maintenance",
+     "update": "Maintenance in progress",
+     "url": "https://stspg.io/4xsmlg8c2x4y",
+     "at": "2026-12-09T18:30:08.287-05:00"
+    },
+    {
      "title": "VSA10 - Scheduled System Maintenance US",
      "update": "Maintenance in progress",
      "url": "https://stspg.io/j8x6gwttmgqw",
      "at": "2026-12-09T16:01:07.606-05:00"
-    },
-    {
-     "title": "Autotask PSA - EU1, DE1 - Maintenance Notice",
-     "update": "Maintenance in progress",
-     "url": "https://stspg.io/29pghkgvbw0v",
-     "at": "2026-12-09T16:00:07.321-05:00"
-    },
-    {
-     "title": "VSA10 - Scheduled System Maintenance EU",
-     "update": "Maintenance in progress",
-     "url": "https://stspg.io/r72rpsthjl4c",
-     "at": "2026-12-09T15:01:19.751-05:00"
     },
     {
      "title": "Scheduled Maintenance – Cloud Target Appliance Upgrades",
@@ -760,7 +754,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-08T17:29:00.755Z",
-   "checked": "2026-12-09T22:41:09.177Z"
+   "checked": "2026-12-09T23:43:19.256Z"
   },
   "origence": {
    "name": "Origence (NA)",
@@ -769,12 +763,12 @@
    "detail": "Can't read this page: HTTP 404",
    "incidents": [],
    "components": [],
-   "fails": 316,
+   "fails": 317,
    "error": "HTTP 404",
-   "badStreak": 316,
+   "badStreak": 317,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-09T22:41:09.177Z"
+   "checked": "2026-12-09T23:43:19.256Z"
   }
  }
 }
