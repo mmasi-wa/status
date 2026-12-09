@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:00:13.283Z",
+ "updated": "2026-12-09T20:18:49.186Z",
  "sources": {
   "sentinelone": {
    "name": "SentinelOne",
@@ -284,7 +284,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-09T19:00:13.283Z"
+   "checked": "2026-12-09T20:18:49.186Z"
   },
   "zoom": {
    "name": "Zoom Phone & Meetings (NA)",
@@ -531,7 +531,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-09T19:00:13.283Z"
+   "checked": "2026-12-09T20:18:49.186Z"
   },
   "cox": {
    "name": "Dealertrack & Xtime",
@@ -601,7 +601,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-08T17:29:00.755Z",
-   "checked": "2026-12-09T19:00:13.283Z"
+   "checked": "2026-12-09T20:18:49.186Z"
   },
   "cdk": {
    "name": "CDK Unify",
@@ -615,7 +615,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-09T19:00:13.283Z"
+   "checked": "2026-12-09T20:18:49.186Z"
   },
   "meraki": {
    "name": "Meraki (NA)",
@@ -665,7 +665,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-04T22:39:31.552Z",
-   "checked": "2026-12-09T19:00:13.283Z"
+   "checked": "2026-12-09T20:18:49.186Z"
   },
   "google": {
    "name": "Google Workspace",
@@ -679,7 +679,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-09T07:49:38.630Z",
-   "checked": "2026-12-09T19:00:13.283Z"
+   "checked": "2026-12-09T20:18:49.186Z"
   },
   "kaseya": {
    "name": "Kaseya VSA X & BMS (NA)",
@@ -724,10 +724,34 @@
    ],
    "incidents": [
     {
-     "title": "VSA9 - Scheduled System Maintenance",
+     "title": "VSA9 - Scheduled System Maintenance - RSSPRM",
      "update": "Maintenance in progress",
-     "url": "https://stspg.io/b21bxf9tjg3s",
-     "at": "2026-12-09T13:31:07.588-05:00"
+     "url": "https://stspg.io/xcs3v5d4pc6t",
+     "at": "2026-12-09T15:02:07.692-05:00"
+    },
+    {
+     "title": "VSA10 - Scheduled System Maintenance EU",
+     "update": "Maintenance in progress",
+     "url": "https://stspg.io/r72rpsthjl4c",
+     "at": "2026-12-09T15:01:19.751-05:00"
+    },
+    {
+     "title": "PSA - 2026.6.4 Minor Release - UKLR01, UK01, UK02, UK03, EU1",
+     "update": "Maintenance in progress",
+     "url": "https://stspg.io/dzkjxttrzdnj",
+     "at": "2026-12-09T15:01:07.993-05:00"
+    },
+    {
+     "title": "PSA - 2026.6.4 - PSA Minor Release - German (Deutsch)",
+     "update": "Maintenance in progress",
+     "url": "https://stspg.io/hp32p5zljpq5",
+     "at": "2026-12-09T15:00:08.157-05:00"
+    },
+    {
+     "title": "RMM - Merlot (EU2) - Platform Maintenance",
+     "update": "Maintenance in progress",
+     "url": "https://stspg.io/gzdl02knf9wl",
+     "at": "2026-12-09T14:30:07.307-05:00"
     },
     {
      "title": "VSA10 - Scheduled System Maintenance APAC",
@@ -754,7 +778,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-08T17:29:00.755Z",
-   "checked": "2026-12-09T19:00:13.283Z"
+   "checked": "2026-12-09T20:18:49.186Z"
   },
   "origence": {
    "name": "Origence (NA)",
@@ -763,12 +787,12 @@
    "detail": "Can't read this page: HTTP 404",
    "incidents": [],
    "components": [],
-   "fails": 313,
+   "fails": 314,
    "error": "HTTP 404",
-   "badStreak": 313,
+   "badStreak": 314,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-09T19:00:13.283Z"
+   "checked": "2026-12-09T20:18:49.186Z"
   }
  }
 }
