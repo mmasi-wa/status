@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:28:23.857Z",
+ "updated": "2026-12-10T06:18:53.589Z",
  "sources": {
   "sentinelone": {
    "name": "SentinelOne",
@@ -284,7 +284,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-10T04:28:23.857Z"
+   "checked": "2026-12-10T06:18:53.589Z"
   },
   "zoom": {
    "name": "Zoom Phone & Meetings (NA)",
@@ -534,10 +534,10 @@
    "detail": "1 component(s) affected",
    "fails": 0,
    "error": null,
-   "badStreak": 5,
+   "badStreak": 6,
    "alerting": false,
    "lastChange": "2026-12-09T22:41:09.177Z",
-   "checked": "2026-12-10T04:28:23.857Z"
+   "checked": "2026-12-10T06:18:53.589Z"
   },
   "cox": {
    "name": "Dealertrack & Xtime",
@@ -607,7 +607,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-08T17:29:00.755Z",
-   "checked": "2026-12-10T04:28:23.857Z"
+   "checked": "2026-12-10T06:18:53.589Z"
   },
   "cdk": {
    "name": "CDK Unify",
@@ -621,7 +621,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-10T04:28:23.857Z"
+   "checked": "2026-12-10T06:18:53.589Z"
   },
   "meraki": {
    "name": "Meraki (NA)",
@@ -671,7 +671,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-04T22:39:31.552Z",
-   "checked": "2026-12-10T04:28:23.857Z"
+   "checked": "2026-12-10T06:18:53.589Z"
   },
   "google": {
    "name": "Google Workspace",
@@ -685,7 +685,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-09T07:49:38.630Z",
-   "checked": "2026-12-10T04:28:23.857Z"
+   "checked": "2026-12-10T06:18:53.589Z"
   },
   "kaseya": {
    "name": "Kaseya VSA X & BMS (NA)",
@@ -730,10 +730,10 @@
    ],
    "incidents": [
     {
-     "title": "Scheduled Maintenance – Cloud Target Appliance Upgrades",
+     "title": "KaseyaOne - Release - Maintenance Notice",
      "update": "Maintenance in progress",
-     "url": "https://stspg.io/6w179y9wm006",
-     "at": "2026-12-09T11:02:26.821-05:00"
+     "url": "https://stspg.io/hgkg268hkzfb",
+     "at": "2026-12-10T01:00:08.076-05:00"
     }
    ],
    "detail": "All monitored components operational",
@@ -742,7 +742,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-08T17:29:00.755Z",
-   "checked": "2026-12-10T04:28:23.857Z"
+   "checked": "2026-12-10T06:18:53.589Z"
   },
   "origence": {
    "name": "Origence (NA)",
@@ -751,12 +751,12 @@
    "detail": "Can't read this page: HTTP 404",
    "incidents": [],
    "components": [],
-   "fails": 320,
+   "fails": 321,
    "error": "HTTP 404",
-   "badStreak": 320,
+   "badStreak": 321,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-10T04:28:23.857Z"
+   "checked": "2026-12-10T06:18:53.589Z"
   }
  }
 }
