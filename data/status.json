@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:43:19.256Z",
+ "updated": "2026-12-10T00:52:31.409Z",
  "sources": {
   "sentinelone": {
    "name": "SentinelOne",
@@ -284,7 +284,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-09T23:43:19.256Z"
+   "checked": "2026-12-10T00:52:31.409Z"
   },
   "zoom": {
    "name": "Zoom Phone & Meetings (NA)",
@@ -519,10 +519,10 @@
    ],
    "incidents": [
     {
-     "title": "Service degradation affecting Number Feature changes for a subset of North American telephone numbers",
+     "title": "Service Degradation Affecting Number Feature changes for a subset of North American telephone numbers",
      "update": "We have successfully identified the root cause affecting Number feature changes for a subset of telephone numbers due to an underlying carrier issue in North America\n\nOur team is actively working with our underlying carrier on a resolution. We will keep you informed with timely updates as progress is made. \n\nThank you for your patience.",
      "url": "https://stspg.io/dcdbh3ms7rfc",
-     "at": "2026-12-09T13:43:42.051-08:00"
+     "at": "2026-12-09T16:32:47.841-08:00"
     },
     {
      "title": "Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)",
@@ -534,10 +534,10 @@
    "detail": "1 component(s) affected",
    "fails": 0,
    "error": null,
-   "badStreak": 2,
+   "badStreak": 3,
    "alerting": false,
    "lastChange": "2026-12-09T22:41:09.177Z",
-   "checked": "2026-12-09T23:43:19.256Z"
+   "checked": "2026-12-10T00:52:31.409Z"
   },
   "cox": {
    "name": "Dealertrack & Xtime",
@@ -607,7 +607,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-08T17:29:00.755Z",
-   "checked": "2026-12-09T23:43:19.256Z"
+   "checked": "2026-12-10T00:52:31.409Z"
   },
   "cdk": {
    "name": "CDK Unify",
@@ -621,7 +621,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-09T23:43:19.256Z"
+   "checked": "2026-12-10T00:52:31.409Z"
   },
   "meraki": {
    "name": "Meraki (NA)",
@@ -671,7 +671,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-04T22:39:31.552Z",
-   "checked": "2026-12-09T23:43:19.256Z"
+   "checked": "2026-12-10T00:52:31.409Z"
   },
   "google": {
    "name": "Google Workspace",
@@ -685,7 +685,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-09T07:49:38.630Z",
-   "checked": "2026-12-09T23:43:19.256Z"
+   "checked": "2026-12-10T00:52:31.409Z"
   },
   "kaseya": {
    "name": "Kaseya VSA X & BMS (NA)",
@@ -700,12 +700,12 @@
     {
      "id": "dz8gyp10v1r8",
      "name": "VSA X / US",
-     "status": "maintenance"
+     "status": "operational"
     },
     {
      "id": "fs1nc7hjqr8k",
      "name": "VSA X / US - Andromeda10",
-     "status": "maintenance"
+     "status": "operational"
     },
     {
      "id": "h9lg71j4zzpk",
@@ -720,7 +720,7 @@
     {
      "id": "vscfp92974jh",
      "name": "VSA X / US - Remote Control",
-     "status": "maintenance"
+     "status": "operational"
     },
     {
      "id": "bygh2ztpzggp",
@@ -736,12 +736,6 @@
      "at": "2026-12-09T18:30:08.287-05:00"
     },
     {
-     "title": "VSA10 - Scheduled System Maintenance US",
-     "update": "Maintenance in progress",
-     "url": "https://stspg.io/j8x6gwttmgqw",
-     "at": "2026-12-09T16:01:07.606-05:00"
-    },
-    {
      "title": "Scheduled Maintenance – Cloud Target Appliance Upgrades",
      "update": "Maintenance in progress",
      "url": "https://stspg.io/6w179y9wm006",
@@ -754,7 +748,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-08T17:29:00.755Z",
-   "checked": "2026-12-09T23:43:19.256Z"
+   "checked": "2026-12-10T00:52:31.409Z"
   },
   "origence": {
    "name": "Origence (NA)",
@@ -763,12 +757,12 @@
    "detail": "Can't read this page: HTTP 404",
    "incidents": [],
    "components": [],
-   "fails": 317,
+   "fails": 318,
    "error": "HTTP 404",
-   "badStreak": 317,
+   "badStreak": 318,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-09T23:43:19.256Z"
+   "checked": "2026-12-10T00:52:31.409Z"
   }
  }
 }
