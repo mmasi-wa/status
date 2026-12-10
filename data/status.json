@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:18:53.589Z",
+ "updated": "2026-12-10T08:36:00.934Z",
  "sources": {
   "sentinelone": {
    "name": "SentinelOne",
@@ -284,12 +284,12 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-10T06:18:53.589Z"
+   "checked": "2026-12-10T08:36:00.934Z"
   },
   "zoom": {
    "name": "Zoom Phone & Meetings (NA)",
    "link": "https://www.zoomstatus.com",
-   "status": "degraded",
+   "status": "operational",
    "components": [
     {
      "id": "3z7b6jks10hm",
@@ -299,7 +299,7 @@
     {
      "id": "jh6w5p8b9yv9",
      "name": "Zoom Phone - NORTH AMERICA / Zoom Phone",
-     "status": "degraded"
+     "status": "operational"
     },
     {
      "id": "c0vx53f3d6v5",
@@ -519,25 +519,19 @@
    ],
    "incidents": [
     {
-     "title": "Service degradation affecting Number Feature changes for a subset of North American telephone numbers",
-     "update": "We continue to work with our underlying vendor on Number feature changes affecting a subset of telephone numbers in North America\n\nWe will keep you informed with timely updates as progress is made.\n\nThank you for your patience.",
-     "url": "https://stspg.io/dcdbh3ms7rfc",
-     "at": "2026-12-09T17:44:47.385-08:00"
-    },
-    {
      "title": "Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)",
      "update": "Maintenance in progress",
      "url": "https://stspg.io/5h9vjfq5clpj",
      "at": "2026-11-25T08:00:08.289-08:00"
     }
    ],
-   "detail": "1 component(s) affected",
+   "detail": "All monitored components operational",
    "fails": 0,
    "error": null,
-   "badStreak": 6,
+   "badStreak": 0,
    "alerting": false,
-   "lastChange": "2026-12-09T22:41:09.177Z",
-   "checked": "2026-12-10T06:18:53.589Z"
+   "lastChange": "2026-12-10T08:36:00.934Z",
+   "checked": "2026-12-10T08:36:00.934Z"
   },
   "cox": {
    "name": "Dealertrack & Xtime",
@@ -607,7 +601,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-08T17:29:00.755Z",
-   "checked": "2026-12-10T06:18:53.589Z"
+   "checked": "2026-12-10T08:36:00.934Z"
   },
   "cdk": {
    "name": "CDK Unify",
@@ -621,7 +615,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-10T06:18:53.589Z"
+   "checked": "2026-12-10T08:36:00.934Z"
   },
   "meraki": {
    "name": "Meraki (NA)",
@@ -671,7 +665,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-04T22:39:31.552Z",
-   "checked": "2026-12-10T06:18:53.589Z"
+   "checked": "2026-12-10T08:36:00.934Z"
   },
   "google": {
    "name": "Google Workspace",
@@ -685,7 +679,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-09T07:49:38.630Z",
-   "checked": "2026-12-10T06:18:53.589Z"
+   "checked": "2026-12-10T08:36:00.934Z"
   },
   "kaseya": {
    "name": "Kaseya VSA X & BMS (NA)",
@@ -725,10 +719,16 @@
     {
      "id": "bygh2ztpzggp",
      "name": "VSA X / Software Catalog",
-     "status": "operational"
+     "status": "maintenance"
     }
    ],
    "incidents": [
+    {
+     "title": "[Datto RMM][VSA9][VSA10] Scheduled Maintenance - Software Catalog Update",
+     "update": "Maintenance in progress",
+     "url": "https://stspg.io/b7tfhmz5pn4f",
+     "at": "2026-12-10T03:15:07.440-05:00"
+    },
     {
      "title": "KaseyaOne - Release - Maintenance Notice",
      "update": "Maintenance in progress",
@@ -742,7 +742,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-08T17:29:00.755Z",
-   "checked": "2026-12-10T06:18:53.589Z"
+   "checked": "2026-12-10T08:36:00.934Z"
   },
   "origence": {
    "name": "Origence (NA)",
@@ -751,12 +751,12 @@
    "detail": "Can't read this page: HTTP 404",
    "incidents": [],
    "components": [],
-   "fails": 321,
+   "fails": 322,
    "error": "HTTP 404",
-   "badStreak": 321,
+   "badStreak": 322,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-10T06:18:53.589Z"
+   "checked": "2026-12-10T08:36:00.934Z"
   }
  }
 }
