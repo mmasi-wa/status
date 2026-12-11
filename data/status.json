@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T14:50:16.485Z",
+ "updated": "2026-12-11T16:18:06.898Z",
  "sources": {
   "sentinelone": {
    "name": "SentinelOne",
@@ -284,7 +284,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-11T14:50:16.485Z"
+   "checked": "2026-12-11T16:18:06.898Z"
   },
   "zoom": {
    "name": "Zoom Phone & Meetings (NA)",
@@ -531,7 +531,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-10T08:36:00.934Z",
-   "checked": "2026-12-11T14:50:16.485Z"
+   "checked": "2026-12-11T16:18:06.898Z"
   },
   "cox": {
    "name": "Dealertrack & Xtime",
@@ -601,7 +601,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-08T17:29:00.755Z",
-   "checked": "2026-12-11T14:50:16.485Z"
+   "checked": "2026-12-11T16:18:06.898Z"
   },
   "cdk": {
    "name": "CDK Unify",
@@ -615,7 +615,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-11T14:50:16.485Z"
+   "checked": "2026-12-11T16:18:06.898Z"
   },
   "meraki": {
    "name": "Meraki (NA)",
@@ -665,7 +665,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-04T22:39:31.552Z",
-   "checked": "2026-12-11T14:50:16.485Z"
+   "checked": "2026-12-11T16:18:06.898Z"
   },
   "google": {
    "name": "Google Workspace",
@@ -679,7 +679,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-09T07:49:38.630Z",
-   "checked": "2026-12-11T14:50:16.485Z"
+   "checked": "2026-12-11T16:18:06.898Z"
   },
   "kaseya": {
    "name": "Kaseya VSA X & BMS (NA)",
@@ -724,10 +724,16 @@
    ],
    "incidents": [
     {
-     "title": "VSA9 - Scheduled System Maintenance",
+     "title": "Autotask PSA - AU01 - Maintenance Notice",
      "update": "Maintenance in progress",
-     "url": "https://stspg.io/nxrqy0fzrrf8",
-     "at": "2026-12-11T09:30:17.787-05:00"
+     "url": "https://stspg.io/8vqyncrg43mc",
+     "at": "2026-12-11T11:00:13.216-05:00"
+    },
+    {
+     "title": "BMS - Scheduled Maintenance - v5.61 Release - APAC",
+     "update": "Maintenance in progress",
+     "url": "https://stspg.io/x9h4ssbrsj1n",
+     "at": "2026-12-11T10:00:11.674-05:00"
     }
    ],
    "detail": "All monitored components operational",
@@ -736,7 +742,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-08T17:29:00.755Z",
-   "checked": "2026-12-11T14:50:16.485Z"
+   "checked": "2026-12-11T16:18:06.898Z"
   },
   "origence": {
    "name": "Origence (NA)",
@@ -745,12 +751,12 @@
    "detail": "Can't read this page: HTTP 404",
    "incidents": [],
    "components": [],
-   "fails": 341,
+   "fails": 342,
    "error": "HTTP 404",
-   "badStreak": 341,
+   "badStreak": 342,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-11T14:50:16.485Z"
+   "checked": "2026-12-11T16:18:06.898Z"
   }
  }
 }
