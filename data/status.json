@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:09:14.834Z",
+ "updated": "2026-12-12T12:16:43.393Z",
  "sources": {
   "sentinelone": {
    "name": "SentinelOne",
@@ -284,7 +284,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-12T11:09:14.834Z"
+   "checked": "2026-12-12T12:16:43.393Z"
   },
   "zoom": {
    "name": "Zoom Phone & Meetings (NA)",
@@ -294,12 +294,12 @@
     {
      "id": "3z7b6jks10hm",
      "name": "Zoom Meetings / Zoom Meetings",
-     "status": "maintenance"
+     "status": "operational"
     },
     {
      "id": "jh6w5p8b9yv9",
      "name": "Zoom Phone - NORTH AMERICA / Zoom Phone",
-     "status": "maintenance"
+     "status": "operational"
     },
     {
      "id": "c0vx53f3d6v5",
@@ -454,7 +454,7 @@
     {
      "id": "gkx8x46kw77h",
      "name": "Zoom Meetings / Recording",
-     "status": "maintenance"
+     "status": "operational"
     },
     {
      "id": "97j86xk8dflw",
@@ -519,12 +519,6 @@
    ],
    "incidents": [
     {
-     "title": "Network Maintenance in SJC Data Center: December 11, 2026",
-     "update": "Maintenance in progress",
-     "url": "https://stspg.io/75cy024781b8",
-     "at": "2026-12-11T22:00:09.607-08:00"
-    },
-    {
      "title": "Zoom FileServer Release : December, 2026 (No Operational Impact)",
      "update": "Maintenance in progress",
      "url": "https://stspg.io/1rk89h7m2rq9",
@@ -543,7 +537,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-10T08:36:00.934Z",
-   "checked": "2026-12-12T11:09:14.834Z"
+   "checked": "2026-12-12T12:16:43.393Z"
   },
   "cox": {
    "name": "Dealertrack & Xtime",
@@ -613,7 +607,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-08T17:29:00.755Z",
-   "checked": "2026-12-12T11:09:14.834Z"
+   "checked": "2026-12-12T12:16:43.393Z"
   },
   "cdk": {
    "name": "CDK Unify",
@@ -627,7 +621,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-12T11:09:14.834Z"
+   "checked": "2026-12-12T12:16:43.393Z"
   },
   "meraki": {
    "name": "Meraki (NA)",
@@ -677,7 +671,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-04T22:39:31.552Z",
-   "checked": "2026-12-12T11:09:14.834Z"
+   "checked": "2026-12-12T12:16:43.393Z"
   },
   "google": {
    "name": "Google Workspace",
@@ -691,7 +685,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-09T07:49:38.630Z",
-   "checked": "2026-12-12T11:09:14.834Z"
+   "checked": "2026-12-12T12:16:43.393Z"
   },
   "kaseya": {
    "name": "Kaseya VSA X & BMS (NA)",
@@ -734,14 +728,21 @@
      "status": "operational"
     }
    ],
-   "incidents": [],
+   "incidents": [
+    {
+     "title": "VSA9 - Scheduled System Maintenance - Leo45",
+     "update": "Maintenance in progress",
+     "url": "https://stspg.io/14x440v9khvj",
+     "at": "2026-12-12T07:00:08.598-05:00"
+    }
+   ],
    "detail": "All monitored components operational",
    "fails": 0,
    "error": null,
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-08T17:29:00.755Z",
-   "checked": "2026-12-12T11:09:14.834Z"
+   "checked": "2026-12-12T12:16:43.393Z"
   },
   "origence": {
    "name": "Origence (NA)",
@@ -750,12 +751,12 @@
    "detail": "Can't read this page: HTTP 404",
    "incidents": [],
    "components": [],
-   "fails": 356,
+   "fails": 357,
    "error": "HTTP 404",
-   "badStreak": 356,
+   "badStreak": 357,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-12T11:09:14.834Z"
+   "checked": "2026-12-12T12:16:43.393Z"
   }
  }
 }
