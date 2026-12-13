@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:48:12.570Z",
+ "updated": "2026-12-13T16:49:06.564Z",
  "sources": {
   "sentinelone": {
    "name": "SentinelOne",
@@ -34,7 +34,7 @@
     {
      "id": "22cccwknmr5y",
      "name": "Singularity Operations Center and Management Console / USA (NA1)",
-     "status": "maintenance"
+     "status": "operational"
     },
     {
      "id": "rbs9yv05y864",
@@ -49,7 +49,7 @@
     {
      "id": "jprqg999pq9w",
      "name": "Singularity Operations Center and Management Console / USA (NA4)",
-     "status": "maintenance"
+     "status": "operational"
     },
     {
      "id": "tq74lmxzkrm7",
@@ -94,7 +94,7 @@
     {
      "id": "2x9lm14th1qh",
      "name": "Singularity Operations Center and Management Console / Canada (NA3)",
-     "status": "maintenance"
+     "status": "operational"
     },
     {
      "id": "5r8nksg6md0g",
@@ -124,7 +124,7 @@
     {
      "id": "n3lbc2kxbp90",
      "name": "Singularity Operations Center and Management Console / Germany (EU1)",
-     "status": "maintenance"
+     "status": "operational"
     },
     {
      "id": "8q8n57svvdd6",
@@ -154,7 +154,7 @@
     {
      "id": "pw2h5th72g7m",
      "name": "Singularity Operations Center and Management Console / Germany (EU2)",
-     "status": "maintenance"
+     "status": "operational"
     },
     {
      "id": "8dcbfjj81h0n",
@@ -184,7 +184,7 @@
     {
      "id": "qhdwk4fm5kzd",
      "name": "Singularity Operations Center and Management Console / Singapore (AP1)",
-     "status": "maintenance"
+     "status": "operational"
     },
     {
      "id": "1j4gb9yv3xbh",
@@ -214,7 +214,7 @@
     {
      "id": "9vft6hlgbzhz",
      "name": "Singularity Operations Center and Management Console / Australia (AP2)",
-     "status": "maintenance"
+     "status": "operational"
     },
     {
      "id": "cwx8yc78fd45",
@@ -244,12 +244,12 @@
     {
      "id": "58cgw32v4b6n",
      "name": "Singularity Operations Center and Management Console / India (AP3)",
-     "status": "maintenance"
+     "status": "operational"
     },
     {
      "id": "bz6q9h84yx84",
      "name": "Singularity Operations Center and Management Console / KSA (ME1)",
-     "status": "maintenance"
+     "status": "operational"
     },
     {
      "id": "lw4ll0g9nyb2",
@@ -277,21 +277,14 @@
      "status": "operational"
     }
    ],
-   "incidents": [
-    {
-     "title": "Sunday maintenance window for version S-26.4.2",
-     "update": "Maintenance in progress",
-     "url": "https://stspg.io/7t3k5b2hzmsz",
-     "at": "2026-12-13T07:00:12.418Z"
-    }
-   ],
+   "incidents": [],
    "detail": "All monitored components operational",
    "fails": 0,
    "error": null,
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-13T15:48:12.570Z"
+   "checked": "2026-12-13T16:49:06.564Z"
   },
   "zoom": {
    "name": "Zoom Phone & Meetings (NA)",
@@ -538,7 +531,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-10T08:36:00.934Z",
-   "checked": "2026-12-13T15:48:12.570Z"
+   "checked": "2026-12-13T16:49:06.564Z"
   },
   "cox": {
    "name": "Dealertrack & Xtime",
@@ -608,7 +601,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-08T17:29:00.755Z",
-   "checked": "2026-12-13T15:48:12.570Z"
+   "checked": "2026-12-13T16:49:06.564Z"
   },
   "cdk": {
    "name": "CDK Unify",
@@ -622,7 +615,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-13T15:48:12.570Z"
+   "checked": "2026-12-13T16:49:06.564Z"
   },
   "meraki": {
    "name": "Meraki (NA)",
@@ -672,7 +665,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-04T22:39:31.552Z",
-   "checked": "2026-12-13T15:48:12.570Z"
+   "checked": "2026-12-13T16:49:06.564Z"
   },
   "google": {
    "name": "Google Workspace",
@@ -686,7 +679,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-09T07:49:38.630Z",
-   "checked": "2026-12-13T15:48:12.570Z"
+   "checked": "2026-12-13T16:49:06.564Z"
   },
   "kaseya": {
    "name": "Kaseya VSA X & BMS (NA)",
@@ -736,7 +729,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-08T17:29:00.755Z",
-   "checked": "2026-12-13T15:48:12.570Z"
+   "checked": "2026-12-13T16:49:06.564Z"
   },
   "origence": {
    "name": "Origence (NA)",
@@ -745,12 +738,12 @@
    "detail": "Can't read this page: HTTP 404",
    "incidents": [],
    "components": [],
-   "fails": 378,
+   "fails": 379,
    "error": "HTTP 404",
-   "badStreak": 378,
+   "badStreak": 379,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-13T15:48:12.570Z"
+   "checked": "2026-12-13T16:49:06.564Z"
   }
  }
 }
