@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:18:40.388Z",
+ "updated": "2026-12-13T04:04:38.510Z",
  "sources": {
   "sentinelone": {
    "name": "SentinelOne",
@@ -284,7 +284,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-13T02:18:40.388Z"
+   "checked": "2026-12-13T04:04:38.510Z"
   },
   "zoom": {
    "name": "Zoom Phone & Meetings (NA)",
@@ -294,12 +294,12 @@
     {
      "id": "3z7b6jks10hm",
      "name": "Zoom Meetings / Zoom Meetings",
-     "status": "operational"
+     "status": "maintenance"
     },
     {
      "id": "jh6w5p8b9yv9",
      "name": "Zoom Phone - NORTH AMERICA / Zoom Phone",
-     "status": "operational"
+     "status": "maintenance"
     },
     {
      "id": "c0vx53f3d6v5",
@@ -424,7 +424,7 @@
     {
      "id": "rhmrtnvc7xrt",
      "name": "Zoom Meetings / Live Streaming",
-     "status": "operational"
+     "status": "maintenance"
     },
     {
      "id": "0842bncf5q9f",
@@ -434,7 +434,7 @@
     {
      "id": "ntdt65v1f9rv",
      "name": "Zoom Meetings / Meeting Dial-in/Telephony",
-     "status": "operational"
+     "status": "maintenance"
     },
     {
      "id": "5xglgm6kl1dk",
@@ -444,7 +444,7 @@
     {
      "id": "3ml2fn8g0psv",
      "name": "Zoom Meetings / Zoom Conference Room Connector",
-     "status": "operational"
+     "status": "maintenance"
     },
     {
      "id": "kvrj9x7kgp2b",
@@ -479,12 +479,12 @@
     {
      "id": "q4msk5dl4bhm",
      "name": "Zoom Meetings / Zoom Webinars",
-     "status": "operational"
+     "status": "maintenance"
     },
     {
      "id": "rsh1v3gbhtsy",
      "name": "Zoom Meetings / Zoom AI",
-     "status": "operational"
+     "status": "maintenance"
     },
     {
      "id": "9qv6bp63zynp",
@@ -519,6 +519,12 @@
    ],
    "incidents": [
     {
+     "title": "Network Maintenance in SJC Datacenter: December 12, 2026",
+     "update": "Maintenance in progress",
+     "url": "https://stspg.io/432c19tpjlz9",
+     "at": "2026-12-12T20:00:16.991-08:00"
+    },
+    {
      "title": "Zoom FileServer Release : December, 2026 (No Operational Impact)",
      "update": "Maintenance in progress",
      "url": "https://stspg.io/1rk89h7m2rq9",
@@ -531,7 +537,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-10T08:36:00.934Z",
-   "checked": "2026-12-13T02:18:40.388Z"
+   "checked": "2026-12-13T04:04:38.510Z"
   },
   "cox": {
    "name": "Dealertrack & Xtime",
@@ -601,7 +607,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-08T17:29:00.755Z",
-   "checked": "2026-12-13T02:18:40.388Z"
+   "checked": "2026-12-13T04:04:38.510Z"
   },
   "cdk": {
    "name": "CDK Unify",
@@ -615,7 +621,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-13T02:18:40.388Z"
+   "checked": "2026-12-13T04:04:38.510Z"
   },
   "meraki": {
    "name": "Meraki (NA)",
@@ -665,7 +671,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-04T22:39:31.552Z",
-   "checked": "2026-12-13T02:18:40.388Z"
+   "checked": "2026-12-13T04:04:38.510Z"
   },
   "google": {
    "name": "Google Workspace",
@@ -679,7 +685,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-09T07:49:38.630Z",
-   "checked": "2026-12-13T02:18:40.388Z"
+   "checked": "2026-12-13T04:04:38.510Z"
   },
   "kaseya": {
    "name": "Kaseya VSA X & BMS (NA)",
@@ -724,12 +730,6 @@
    ],
    "incidents": [
     {
-     "title": "Autotask - All Zones - Server Maintenance Notice",
-     "update": "Maintenance in progress",
-     "url": "https://stspg.io/zfsjmfwlk1jm",
-     "at": "2026-12-12T17:00:09.124-05:00"
-    },
-    {
      "title": "Scheduled Maintenance – Cloud Target Appliance Upgrades",
      "update": "Maintenance in progress",
      "url": "https://stspg.io/w2l05d71kgm9",
@@ -742,7 +742,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-08T17:29:00.755Z",
-   "checked": "2026-12-13T02:18:40.388Z"
+   "checked": "2026-12-13T04:04:38.510Z"
   },
   "origence": {
    "name": "Origence (NA)",
@@ -751,12 +751,12 @@
    "detail": "Can't read this page: HTTP 404",
    "incidents": [],
    "components": [],
-   "fails": 369,
+   "fails": 370,
    "error": "HTTP 404",
-   "badStreak": 369,
+   "badStreak": 370,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-13T02:18:40.388Z"
+   "checked": "2026-12-13T04:04:38.510Z"
   }
  }
 }
