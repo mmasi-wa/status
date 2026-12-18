@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:06:55.343Z",
+ "updated": "2026-12-18T12:56:44.270Z",
  "sources": {
   "sentinelone": {
    "name": "SentinelOne",
@@ -284,7 +284,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-18T12:06:55.343Z"
+   "checked": "2026-12-18T12:56:44.270Z"
   },
   "zoom": {
    "name": "Zoom Phone & Meetings (NA)",
@@ -534,10 +534,10 @@
    "detail": "1 component(s) affected",
    "fails": 0,
    "error": null,
-   "badStreak": 1,
+   "badStreak": 2,
    "alerting": false,
    "lastChange": "2026-12-18T12:06:55.343Z",
-   "checked": "2026-12-18T12:06:55.343Z"
+   "checked": "2026-12-18T12:56:44.270Z"
   },
   "cox": {
    "name": "Dealertrack & Xtime",
@@ -607,7 +607,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-17T16:40:41.915Z",
-   "checked": "2026-12-18T12:06:55.343Z"
+   "checked": "2026-12-18T12:56:44.270Z"
   },
   "cdk": {
    "name": "CDK Unify",
@@ -621,7 +621,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-18T12:06:55.343Z"
+   "checked": "2026-12-18T12:56:44.270Z"
   },
   "meraki": {
    "name": "Meraki (NA)",
@@ -671,7 +671,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-04T22:39:31.552Z",
-   "checked": "2026-12-18T12:06:55.343Z"
+   "checked": "2026-12-18T12:56:44.270Z"
   },
   "google": {
    "name": "Google Workspace",
@@ -685,7 +685,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-09T07:49:38.630Z",
-   "checked": "2026-12-18T12:06:55.343Z"
+   "checked": "2026-12-18T12:56:44.270Z"
   },
   "kaseya": {
    "name": "Kaseya VSA X & BMS (NA)",
@@ -735,7 +735,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-08T17:29:00.755Z",
-   "checked": "2026-12-18T12:06:55.343Z"
+   "checked": "2026-12-18T12:56:44.270Z"
   },
   "origence": {
    "name": "Origence (NA)",
@@ -744,12 +744,12 @@
    "detail": "Can't read this page: HTTP 404",
    "incidents": [],
    "components": [],
-   "fails": 495,
+   "fails": 496,
    "error": "HTTP 404",
-   "badStreak": 495,
+   "badStreak": 496,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-18T12:06:55.343Z"
+   "checked": "2026-12-18T12:56:44.270Z"
   }
  }
 }
