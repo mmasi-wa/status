@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:08:43.158Z",
+ "updated": "2026-12-18T17:42:33.898Z",
  "sources": {
   "sentinelone": {
    "name": "SentinelOne",
@@ -284,7 +284,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-18T17:08:43.158Z"
+   "checked": "2026-12-18T17:42:33.898Z"
   },
   "zoom": {
    "name": "Zoom Phone & Meetings (NA)",
@@ -520,9 +520,9 @@
    "incidents": [
     {
      "title": "Service Degradation Affecting Zoom Simulive Webinar",
-     "update": "We have successfully identified the root cause affecting service degradation affecting Zoom Simulive Webinar. \n\nOur team is actively working on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience.",
+     "update": "Our team continue to actively work on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience.",
      "url": "https://stspg.io/zbrxcnzrgn0k",
-     "at": "2026-12-18T03:56:54.525-08:00"
+     "at": "2026-12-18T09:31:55.912-08:00"
     },
     {
      "title": "Network Maintenance in Chennai Datacenter : December 18, 2026",
@@ -540,10 +540,10 @@
    "detail": "1 component(s) affected",
    "fails": 0,
    "error": null,
-   "badStreak": 8,
+   "badStreak": 9,
    "alerting": false,
    "lastChange": "2026-12-18T12:06:55.343Z",
-   "checked": "2026-12-18T17:08:43.158Z"
+   "checked": "2026-12-18T17:42:33.898Z"
   },
   "cox": {
    "name": "Dealertrack & Xtime",
@@ -613,7 +613,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-17T16:40:41.915Z",
-   "checked": "2026-12-18T17:08:43.158Z"
+   "checked": "2026-12-18T17:42:33.898Z"
   },
   "cdk": {
    "name": "CDK Unify",
@@ -627,7 +627,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-18T17:08:43.158Z"
+   "checked": "2026-12-18T17:42:33.898Z"
   },
   "meraki": {
    "name": "Meraki (NA)",
@@ -677,7 +677,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-04T22:39:31.552Z",
-   "checked": "2026-12-18T17:08:43.158Z"
+   "checked": "2026-12-18T17:42:33.898Z"
   },
   "google": {
    "name": "Google Workspace",
@@ -691,7 +691,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-09T07:49:38.630Z",
-   "checked": "2026-12-18T17:08:43.158Z"
+   "checked": "2026-12-18T17:42:33.898Z"
   },
   "kaseya": {
    "name": "Kaseya VSA X & BMS (NA)",
@@ -754,7 +754,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-08T17:29:00.755Z",
-   "checked": "2026-12-18T17:08:43.158Z"
+   "checked": "2026-12-18T17:42:33.898Z"
   },
   "origence": {
    "name": "Origence (NA)",
@@ -763,12 +763,12 @@
    "detail": "Can't read this page: HTTP 404",
    "incidents": [],
    "components": [],
-   "fails": 502,
+   "fails": 503,
    "error": "HTTP 404",
-   "badStreak": 502,
+   "badStreak": 503,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-18T17:08:43.158Z"
+   "checked": "2026-12-18T17:42:33.898Z"
   }
  }
 }
