@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:49:54.740Z",
+ "updated": "2026-12-19T06:21:33.915Z",
  "sources": {
   "sentinelone": {
    "name": "SentinelOne",
@@ -284,7 +284,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-19T05:49:54.740Z"
+   "checked": "2026-12-19T06:21:33.915Z"
   },
   "zoom": {
    "name": "Zoom Phone & Meetings (NA)",
@@ -294,12 +294,12 @@
     {
      "id": "3z7b6jks10hm",
      "name": "Zoom Meetings / Zoom Meetings",
-     "status": "operational"
+     "status": "maintenance"
     },
     {
      "id": "jh6w5p8b9yv9",
      "name": "Zoom Phone - NORTH AMERICA / Zoom Phone",
-     "status": "operational"
+     "status": "maintenance"
     },
     {
      "id": "c0vx53f3d6v5",
@@ -424,7 +424,7 @@
     {
      "id": "rhmrtnvc7xrt",
      "name": "Zoom Meetings / Live Streaming",
-     "status": "operational"
+     "status": "maintenance"
     },
     {
      "id": "0842bncf5q9f",
@@ -434,7 +434,7 @@
     {
      "id": "ntdt65v1f9rv",
      "name": "Zoom Meetings / Meeting Dial-in/Telephony",
-     "status": "operational"
+     "status": "maintenance"
     },
     {
      "id": "5xglgm6kl1dk",
@@ -444,7 +444,7 @@
     {
      "id": "3ml2fn8g0psv",
      "name": "Zoom Meetings / Zoom Conference Room Connector",
-     "status": "operational"
+     "status": "maintenance"
     },
     {
      "id": "kvrj9x7kgp2b",
@@ -479,12 +479,12 @@
     {
      "id": "q4msk5dl4bhm",
      "name": "Zoom Meetings / Zoom Webinars",
-     "status": "operational"
+     "status": "maintenance"
     },
     {
      "id": "rsh1v3gbhtsy",
      "name": "Zoom Meetings / Zoom AI",
-     "status": "operational"
+     "status": "maintenance"
     },
     {
      "id": "9qv6bp63zynp",
@@ -519,6 +519,12 @@
    ],
    "incidents": [
     {
+     "title": "Network Maintenance in SJC Datacenter: December 18, 2026",
+     "update": "Maintenance in progress",
+     "url": "https://stspg.io/wkv66v5d79m3",
+     "at": "2026-12-18T22:00:12.976-08:00"
+    },
+    {
      "title": "Zoom Contact Center Update: December 19, 2026 (No Operational Impact)",
      "update": "Maintenance in progress",
      "url": "https://stspg.io/tgysf0z0hwg4",
@@ -549,7 +555,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-18T20:57:44.423Z",
-   "checked": "2026-12-19T05:49:54.740Z"
+   "checked": "2026-12-19T06:21:33.915Z"
   },
   "cox": {
    "name": "Dealertrack & Xtime",
@@ -619,7 +625,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-17T16:40:41.915Z",
-   "checked": "2026-12-19T05:49:54.740Z"
+   "checked": "2026-12-19T06:21:33.915Z"
   },
   "cdk": {
    "name": "CDK Unify",
@@ -633,7 +639,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-19T05:49:54.740Z"
+   "checked": "2026-12-19T06:21:33.915Z"
   },
   "meraki": {
    "name": "Meraki (NA)",
@@ -683,7 +689,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-04T22:39:31.552Z",
-   "checked": "2026-12-19T05:49:54.740Z"
+   "checked": "2026-12-19T06:21:33.915Z"
   },
   "google": {
    "name": "Google Workspace",
@@ -697,7 +703,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-09T07:49:38.630Z",
-   "checked": "2026-12-19T05:49:54.740Z"
+   "checked": "2026-12-19T06:21:33.915Z"
   },
   "kaseya": {
    "name": "Kaseya VSA X & BMS (NA)",
@@ -760,7 +766,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-08T17:29:00.755Z",
-   "checked": "2026-12-19T05:49:54.740Z"
+   "checked": "2026-12-19T06:21:33.915Z"
   },
   "origence": {
    "name": "Origence (NA)",
@@ -769,12 +775,12 @@
    "detail": "Can't read this page: HTTP 404",
    "incidents": [],
    "components": [],
-   "fails": 521,
+   "fails": 522,
    "error": "HTTP 404",
-   "badStreak": 521,
+   "badStreak": 522,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-19T05:49:54.740Z"
+   "checked": "2026-12-19T06:21:33.915Z"
   }
  }
 }
