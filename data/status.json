@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:52:00.700Z",
+ "updated": "2026-12-19T12:22:16.063Z",
  "sources": {
   "sentinelone": {
    "name": "SentinelOne",
@@ -284,7 +284,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-19T11:52:00.700Z"
+   "checked": "2026-12-19T12:22:16.063Z"
   },
   "zoom": {
    "name": "Zoom Phone & Meetings (NA)",
@@ -294,12 +294,12 @@
     {
      "id": "3z7b6jks10hm",
      "name": "Zoom Meetings / Zoom Meetings",
-     "status": "maintenance"
+     "status": "operational"
     },
     {
      "id": "jh6w5p8b9yv9",
      "name": "Zoom Phone - NORTH AMERICA / Zoom Phone",
-     "status": "maintenance"
+     "status": "operational"
     },
     {
      "id": "c0vx53f3d6v5",
@@ -424,7 +424,7 @@
     {
      "id": "rhmrtnvc7xrt",
      "name": "Zoom Meetings / Live Streaming",
-     "status": "maintenance"
+     "status": "operational"
     },
     {
      "id": "0842bncf5q9f",
@@ -434,7 +434,7 @@
     {
      "id": "ntdt65v1f9rv",
      "name": "Zoom Meetings / Meeting Dial-in/Telephony",
-     "status": "maintenance"
+     "status": "operational"
     },
     {
      "id": "5xglgm6kl1dk",
@@ -444,7 +444,7 @@
     {
      "id": "3ml2fn8g0psv",
      "name": "Zoom Meetings / Zoom Conference Room Connector",
-     "status": "maintenance"
+     "status": "operational"
     },
     {
      "id": "kvrj9x7kgp2b",
@@ -479,12 +479,12 @@
     {
      "id": "q4msk5dl4bhm",
      "name": "Zoom Meetings / Zoom Webinars",
-     "status": "maintenance"
+     "status": "operational"
     },
     {
      "id": "rsh1v3gbhtsy",
      "name": "Zoom Meetings / Zoom AI",
-     "status": "maintenance"
+     "status": "operational"
     },
     {
      "id": "9qv6bp63zynp",
@@ -519,12 +519,6 @@
    ],
    "incidents": [
     {
-     "title": "Network Maintenance in SJC Datacenter: December 18, 2026",
-     "update": "Maintenance in progress",
-     "url": "https://stspg.io/wkv66v5d79m3",
-     "at": "2026-12-18T22:00:12.976-08:00"
-    },
-    {
      "title": "Decommission of Audio Conferencing Nigeria Premium Toll Number: December 18, 2026 (No Operational Impact)",
      "update": "Maintenance in progress",
      "url": "https://stspg.io/x3ml6r2v0j41",
@@ -543,7 +537,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-18T20:57:44.423Z",
-   "checked": "2026-12-19T11:52:00.700Z"
+   "checked": "2026-12-19T12:22:16.063Z"
   },
   "cox": {
    "name": "Dealertrack & Xtime",
@@ -613,7 +607,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-17T16:40:41.915Z",
-   "checked": "2026-12-19T11:52:00.700Z"
+   "checked": "2026-12-19T12:22:16.063Z"
   },
   "cdk": {
    "name": "CDK Unify",
@@ -627,7 +621,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-19T11:52:00.700Z"
+   "checked": "2026-12-19T12:22:16.063Z"
   },
   "meraki": {
    "name": "Meraki (NA)",
@@ -677,7 +671,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-04T22:39:31.552Z",
-   "checked": "2026-12-19T11:52:00.700Z"
+   "checked": "2026-12-19T12:22:16.063Z"
   },
   "google": {
    "name": "Google Workspace",
@@ -691,7 +685,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-09T07:49:38.630Z",
-   "checked": "2026-12-19T11:52:00.700Z"
+   "checked": "2026-12-19T12:22:16.063Z"
   },
   "kaseya": {
    "name": "Kaseya VSA X & BMS (NA)",
@@ -748,7 +742,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-08T17:29:00.755Z",
-   "checked": "2026-12-19T11:52:00.700Z"
+   "checked": "2026-12-19T12:22:16.063Z"
   },
   "origence": {
    "name": "Origence (NA)",
@@ -757,12 +751,12 @@
    "detail": "Can't read this page: HTTP 404",
    "incidents": [],
    "components": [],
-   "fails": 531,
+   "fails": 532,
    "error": "HTTP 404",
-   "badStreak": 531,
+   "badStreak": 532,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-19T11:52:00.700Z"
+   "checked": "2026-12-19T12:22:16.063Z"
   }
  }
 }
