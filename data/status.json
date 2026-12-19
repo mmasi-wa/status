@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:11:06.908Z",
+ "updated": "2026-12-19T01:07:20.808Z",
  "sources": {
   "sentinelone": {
    "name": "SentinelOne",
@@ -284,7 +284,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-19T00:11:06.908Z"
+   "checked": "2026-12-19T01:07:20.808Z"
   },
   "zoom": {
    "name": "Zoom Phone & Meetings (NA)",
@@ -519,6 +519,24 @@
    ],
    "incidents": [
     {
+     "title": "Zoom Contact Center Update: December 19, 2026 (No Operational Impact)",
+     "update": "Maintenance in progress",
+     "url": "https://stspg.io/tgysf0z0hwg4",
+     "at": "2026-12-18T17:02:07.937-08:00"
+    },
+    {
+     "title": "Decommission of Audio Conferencing Nigeria Premium Toll Number: December 18, 2026 (No Operational Impact)",
+     "update": "Maintenance in progress",
+     "url": "https://stspg.io/x3ml6r2v0j41",
+     "at": "2026-12-18T17:01:07.491-08:00"
+    },
+    {
+     "title": "Zoom Virtual Agent Update: December 19, 2026 (No Operational Impact)",
+     "update": "Maintenance in progress",
+     "url": "https://stspg.io/m37vknnmkr3n",
+     "at": "2026-12-18T17:00:07.885-08:00"
+    },
+    {
      "title": "Zoom FileServer Release : December, 2026 (No Operational Impact)",
      "update": "Maintenance in progress",
      "url": "https://stspg.io/1rk89h7m2rq9",
@@ -531,7 +549,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-18T20:57:44.423Z",
-   "checked": "2026-12-19T00:11:06.908Z"
+   "checked": "2026-12-19T01:07:20.808Z"
   },
   "cox": {
    "name": "Dealertrack & Xtime",
@@ -601,7 +619,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-17T16:40:41.915Z",
-   "checked": "2026-12-19T00:11:06.908Z"
+   "checked": "2026-12-19T01:07:20.808Z"
   },
   "cdk": {
    "name": "CDK Unify",
@@ -615,7 +633,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-19T00:11:06.908Z"
+   "checked": "2026-12-19T01:07:20.808Z"
   },
   "meraki": {
    "name": "Meraki (NA)",
@@ -665,7 +683,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-04T22:39:31.552Z",
-   "checked": "2026-12-19T00:11:06.908Z"
+   "checked": "2026-12-19T01:07:20.808Z"
   },
   "google": {
    "name": "Google Workspace",
@@ -679,7 +697,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-09T07:49:38.630Z",
-   "checked": "2026-12-19T00:11:06.908Z"
+   "checked": "2026-12-19T01:07:20.808Z"
   },
   "kaseya": {
    "name": "Kaseya VSA X & BMS (NA)",
@@ -742,7 +760,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-08T17:29:00.755Z",
-   "checked": "2026-12-19T00:11:06.908Z"
+   "checked": "2026-12-19T01:07:20.808Z"
   },
   "origence": {
    "name": "Origence (NA)",
@@ -751,12 +769,12 @@
    "detail": "Can't read this page: HTTP 404",
    "incidents": [],
    "components": [],
-   "fails": 513,
+   "fails": 514,
    "error": "HTTP 404",
-   "badStreak": 513,
+   "badStreak": 514,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-19T00:11:06.908Z"
+   "checked": "2026-12-19T01:07:20.808Z"
   }
  }
 }
