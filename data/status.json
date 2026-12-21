@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T06:27:25.552Z",
+ "updated": "2026-12-21T07:54:18.337Z",
  "sources": {
   "sentinelone": {
    "name": "SentinelOne",
@@ -284,7 +284,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-21T06:27:25.552Z"
+   "checked": "2026-12-21T07:54:18.337Z"
   },
   "zoom": {
    "name": "Zoom Phone & Meetings (NA)",
@@ -517,21 +517,14 @@
      "status": "operational"
     }
    ],
-   "incidents": [
-    {
-     "title": "Zoom FileServer Release : December, 2026 (No Operational Impact)",
-     "update": "Maintenance in progress",
-     "url": "https://stspg.io/1rk89h7m2rq9",
-     "at": "2026-12-11T18:00:07.676-08:00"
-    }
-   ],
+   "incidents": [],
    "detail": "All monitored components operational",
    "fails": 0,
    "error": null,
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-18T20:57:44.423Z",
-   "checked": "2026-12-21T06:27:25.552Z"
+   "checked": "2026-12-21T07:54:18.337Z"
   },
   "cox": {
    "name": "Dealertrack & Xtime",
@@ -601,7 +594,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-20T09:41:41.672Z",
-   "checked": "2026-12-21T06:27:25.552Z"
+   "checked": "2026-12-21T07:54:18.337Z"
   },
   "cdk": {
    "name": "CDK Unify",
@@ -615,7 +608,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-21T06:27:25.552Z"
+   "checked": "2026-12-21T07:54:18.337Z"
   },
   "meraki": {
    "name": "Meraki (NA)",
@@ -665,7 +658,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-04T22:39:31.552Z",
-   "checked": "2026-12-21T06:27:25.552Z"
+   "checked": "2026-12-21T07:54:18.337Z"
   },
   "google": {
    "name": "Google Workspace",
@@ -679,7 +672,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-09T07:49:38.630Z",
-   "checked": "2026-12-21T06:27:25.552Z"
+   "checked": "2026-12-21T07:54:18.337Z"
   },
   "kaseya": {
    "name": "Kaseya VSA X & BMS (NA)",
@@ -736,7 +729,7 @@
    "badStreak": 0,
    "alerting": false,
    "lastChange": "2026-12-08T17:29:00.755Z",
-   "checked": "2026-12-21T06:27:25.552Z"
+   "checked": "2026-12-21T07:54:18.337Z"
   },
   "origence": {
    "name": "Origence (NA)",
@@ -745,12 +738,12 @@
    "detail": "Can't read this page: HTTP 404",
    "incidents": [],
    "components": [],
-   "fails": 585,
+   "fails": 586,
    "error": "HTTP 404",
-   "badStreak": 585,
+   "badStreak": 586,
    "alerting": false,
    "lastChange": "2026-11-24T17:18:40.217Z",
-   "checked": "2026-12-21T06:27:25.552Z"
+   "checked": "2026-12-21T07:54:18.337Z"
   }
  }
 }
